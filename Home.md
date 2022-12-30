@@ -4,3 +4,8 @@ Welcome to my plugin's wiki! Whether you're just looking for more information ab
 * Player's manual
 * [Github discussions](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/discussions)
 * [Report bugs & requests new features](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/issues)
+
+### Lore & Story
+* Timeline of human space exploration
+* Regions of human space
+* Major organizations and factions
