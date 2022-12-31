@@ -16,7 +16,7 @@ Image| Name| Cost
 ## Energy Generation
 Image| Name| Cost
 ------|------|------
-![multiphasic_reactor](https://user-images.githubusercontent.com/87318892/210140590-e655285f-b9cd-4f6a-b4d2-9f34960943bc.png)| Multiphasic Reactor| 2,950,000
+![multiphasic_reactor](https://user-images.githubusercontent.com/87318892/210140590-e655285f-b9cd-4f6a-b4d2-9f34960943bc.png)| [Multiphasic Reactor](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Multiphasic-Reactor)| 2,950,000
 
 ## Energy Storage
 Image| Name| Cost
