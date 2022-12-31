@@ -5,6 +5,7 @@ After the succes of The Plasma Repeater, better version of the original Plasma C
 Derived from the original Plasma Repeater, this heavier version trades off its larger bursts for a much faster rate of fire. Although the smaller bursts of superheated plasma deal far less damage than its predecessor, the volume of fire results in more damage to the target overall.
 ### Outfitters
 The Modified Plasma Repeater can be purchased in any empire military outfitters:
+
 Crodust, Lifdot
 
 ### Data
