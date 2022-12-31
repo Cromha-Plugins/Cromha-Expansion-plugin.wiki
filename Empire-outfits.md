@@ -1,21 +1,21 @@
-### Guns
+## Guns
 Image| Name| Cost
 -------|--------|-------
 ![modified_plasma_repeater](https://user-images.githubusercontent.com/87318892/210129801-20612b68-d9f2-4588-92a7-8eae4f9490d8.png)| [Modified Plasma Repeater](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Modified-Plasma-Repeater)| 432,000
 
-### Turrets
+## Turrets
 
-### Anti-Missile
+## Anti-Missile
 
-### Secondary Weapons
+## Secondary Weapons
 
-### Ammunition
+## Ammunition
 
-### Ammunition Storage
+## Ammunition Storage
 
-### Energy Generation
+## Energy Generation
 
-### Energy Storage
+## Energy Storage
 Image| Name| Cost
 ------|------|------
 ![tiny battery empire](https://user-images.githubusercontent.com/87318892/210139390-36166eab-b1f0-4e37-9daa-9e20ba56eb4a.png)| Empire Hai Chasm Batteries| 8,000
@@ -24,23 +24,23 @@ Image| Name| Cost
 ![large battery empire](https://user-images.githubusercontent.com/87318892/210139419-41b82fe6-86d9-4fa3-8321-cd1525b28282.png)| Empire Hai Ravine Batteries| 49,000
 ![huge battery empire](https://user-images.githubusercontent.com/87318892/210139431-3a8a43dd-51cf-4d95-8211-9f6e06149022.png)| Empire Hai Valley Batteries| 93,000
 
-### Shields
+## Shields
 
-### Cooling
+## Cooling
 
-### Systems
+## Systems
 
-### Engines
+## Engines
 Image| Name| Cost
 ------|------|------
 ![huge black atomic thruster](https://user-images.githubusercontent.com/87318892/210139278-57ed5506-8021-4dbc-8873-bc6dda8f910b.png)| A860 Black Atomic Thruster| 2,240,000
 ![huge black atomic steering](https://user-images.githubusercontent.com/87318892/210139291-5b99a51d-7733-458a-91d2-f03e53a700e3.png)| A865 Black Atomic Steering| 1,920,000
 
-### Hand to Hand
+## Hand to Hand
 
-### Unique
+## Unique
 
-### Licenses
+## Licenses
 Image| Name| Cost
 ------|------|------
 ![empire_license](https://user-images.githubusercontent.com/87318892/210139519-afe69b94-1615-40d6-b5c8-b8c14735b28a.png)| Empire License| Non buyable
