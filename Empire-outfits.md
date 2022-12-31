@@ -41,3 +41,7 @@ Image| Name| Cost
 ### Unique
 
 ### Licenses
+Image| Name| Cost
+------|------|------
+![empire_license](https://user-images.githubusercontent.com/87318892/210139519-afe69b94-1615-40d6-b5c8-b8c14735b28a.png)| Empire License| Non buyable
+![empire_passport](https://user-images.githubusercontent.com/87318892/210139520-922ecb63-dc0d-4694-9a39-f5d3a2270ecd.png)| Empire Passport| 10,000
