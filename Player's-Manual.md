@@ -1,4 +1,4 @@
 * Get started in Empire space
-* Outifits avaibles
+* [Outfits avaibles](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Outfits-avaibles)
 * Ships avaibles
 * Planets and systems
