@@ -13,7 +13,7 @@ Image| ![multiphasic_reactor](https://user-images.githubusercontent.com/87318892
 Cost| 2,950,000
 Mass| 50
 Energy Generation| 534
-Space Effiency (Energy / Mass)| 10.68
+Space Efficiency (Energy / Mass)| 10.68
 Heat Generation| 1272
-Heat Effiency (Energy / Heat)| 0.4
+Heat Efficiency (Energy / Heat)| 0.4
 Cooling| 540
