@@ -2,17 +2,17 @@ In my plugin, there are severals differents interesting outfits added.
 From engines to batteries to generators and weapons.
 
 ## Categories
-* Guns
-* Turrets
-* Anti-Missile
-* Secondary Weapons
-* Ammunition
-* Ammunition storage
-* Energy Storage
-* Shields
-* Cooling
-* Systems
-* Engines
-* Hand to Hand
-* Unique
-* Licenses
+* [Guns](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#guns)
+* [Turrets](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#turrets)
+* [Anti-Missile](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#anti-missile)
+* [Secondary Weapons](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#secondary-weapons)
+* [Ammunition](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#ammunition)
+* [Ammunition Storage](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#ammunition-storage)
+* [Energy Storage](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#energy-storage)
+* [Shields](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#shields)
+* [Cooling](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#cooling)
+* [Systems](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#systems)
+* [Engines](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#engines)
+* [Hand to Hand](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#hand-to-hand)
+* [Unique](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#unique)
+* [Licenses](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#licenses)
