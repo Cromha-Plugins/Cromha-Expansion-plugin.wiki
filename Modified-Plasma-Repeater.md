@@ -17,8 +17,8 @@ Mass| 37
 Outfit Space| 37
 Range| Cell   
 Innacuracy| 2
-Shield Damage / Second| Cell   
-Hull Damage / Second| Cell   
-Heat / Second| Cell   
+Shield Damage / Second| 222
+Hull Damage / Second| 90
+Heat / Second| 1200
 Velocity| 35
 Lifetime| 20
