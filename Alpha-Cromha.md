@@ -7,7 +7,7 @@ Four differents fleets can spawn on this system:
 * Merchants fleets
 * Mineria convoits fleets
 * Small Hais fleets
-* Miners merchants fleet.
+* Miners merchants fleets.
 
 In this system you will find minables silver and silicon asteroids.
 
