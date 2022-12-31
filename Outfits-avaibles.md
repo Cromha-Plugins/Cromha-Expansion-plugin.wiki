@@ -8,6 +8,7 @@ From engines to batteries to generators and weapons.
 * [Secondary Weapons](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#secondary-weapons)
 * [Ammunition](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#ammunition)
 * [Ammunition Storage](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#ammunition-storage)
+* [Energy Generation](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#energy-generation)
 * [Energy Storage](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#energy-storage)
 * [Shields](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#shields)
 * [Cooling](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits#cooling)
