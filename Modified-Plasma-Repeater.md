@@ -15,7 +15,7 @@ Image| ![modified_plasma_repeater](https://user-images.githubusercontent.com/873
 Cost| 432000
 Mass| 37
 Outfit Space| 37
-Range| Cell   
+Range| 700   
 Innacuracy| 2
 Shield Damage / Second| 222
 Hull Damage / Second| 90
