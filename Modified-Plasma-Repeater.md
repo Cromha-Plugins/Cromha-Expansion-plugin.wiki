@@ -6,3 +6,16 @@ Derived from the original Plasma Repeater, this heavier version trades off its l
 ### Outfitters
 The Modified Plasma Repeater can be purchased in any empire military outfitters:
 Crodust, Lifdot
+
+Attributes| Modified Plasma Repeater
+-------|--------
+Cost| 432000
+Mass| 37
+Outfit Space| 37
+Range| Cell   
+Innacuracy| 2
+Shield Damage / Second| Cell   
+Hull Damage / Second| Cell   
+Heat / Second| Cell   
+Velocity| 35
+Lifetime| 20
