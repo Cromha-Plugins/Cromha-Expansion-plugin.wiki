@@ -7,7 +7,7 @@ But actually there was no anomalies, it was just a way to get people away from h
 ## Systems inside Empire Space
 ![image](https://user-images.githubusercontent.com/87318892/210138068-32c9d0a7-d467-4f74-992c-fee7f1823f20.png)
 * [Alpha Cromha](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Alpha-Cromha)
-* [Beta Cromha](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Beta-Crmha)
+* [Beta Cromha](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Beta-Cromha)
 * Astroid
 * Volcanois
 * Lifdot
