@@ -27,6 +27,9 @@ Image| Name| Cost
 ## Shields
 
 ## Cooling
+Image| Name| Cost
+------|------|------
+![multiphasic_cooler](https://user-images.githubusercontent.com/87318892/210140282-ea1ee1b8-dd39-4be0-ba9e-dd97e50a1581.png)| Multiphasic Cooler| 80,000
 
 ## Systems
 
