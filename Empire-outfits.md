@@ -45,7 +45,7 @@ Image| Name| Cost
 ## Hand to Hand
 Image| Name| Cost
 ------|------|------
-![teleportation_dock](https://user-images.githubusercontent.com/87318892/210150033-c531d76b-1b7d-44a3-9832-82237e873a13.png)| Teleporting Dock| 1,000,000
+![teleportation_dock](https://user-images.githubusercontent.com/87318892/210150033-c531d76b-1b7d-44a3-9832-82237e873a13.png)| [Teleporting Dock](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Teleporting-Dock)| 1,000,000
 
 ## Unique
 
