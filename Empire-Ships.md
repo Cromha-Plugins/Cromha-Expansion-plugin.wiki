@@ -22,7 +22,7 @@ Image| Name| Cost
 Image| Name| Cost
 ------|------|------
 ![mfalcone](https://user-images.githubusercontent.com/87318892/210152835-1698f43b-b75b-415e-a47a-0afa61bb9d2c.png)| Empire Destroyer| 10,930,000
-![empire_destroyer](https://user-images.githubusercontent.com/87318892/210152850-0d55d21f-eecb-4646-a39e-8c55956d59e2.png)| Heavy Empire Destroyer| 37,200,000
+![empire_destroyer](https://user-images.githubusercontent.com/87318892/210176162-48dc8ea4-ef21-41df-9064-346acd18c202.png)| Heavy Empire Destroyer| 37,200,000
 ![blackmanta](https://user-images.githubusercontent.com/87318892/210152859-7601d40c-d50c-4991-82d2-3bce7edbc770.png)| Black Manta (Prototype)| 5,470,000,000
 
 ### Fighter
