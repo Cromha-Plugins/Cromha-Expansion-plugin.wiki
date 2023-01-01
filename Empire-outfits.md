@@ -41,6 +41,7 @@ Image| Name| Cost
 ------|------|------
 ![huge black atomic thruster](https://user-images.githubusercontent.com/87318892/210139278-57ed5506-8021-4dbc-8873-bc6dda8f910b.png)| [A860 Black Atomic Thruster](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Black-Atomic-Engines)| 2,240,000
 ![huge black atomic steering](https://user-images.githubusercontent.com/87318892/210139291-5b99a51d-7733-458a-91d2-f03e53a700e3.png)| [A865 Black Atomic Steering](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Black-Atomic-Engines)| 1,920,000
+![black reverse thruster](https://user-images.githubusercontent.com/87318892/210170428-07c3db6d-2fe0-4b97-abfd-406873cb750f.png)| [AR120 Black Reverse Thruster](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Black-Atomic-Engines)| 740,000
 
 ## Hand to Hand
 Image| Name| Cost
