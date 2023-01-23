@@ -13,5 +13,8 @@ But actually there was no anomalies, it was just a way to get people away from h
 * Lifdot
 * Calor stil
 * Sapriaptu
+* Kaliptan
+* Solifar
+* Skeruto
 
 
