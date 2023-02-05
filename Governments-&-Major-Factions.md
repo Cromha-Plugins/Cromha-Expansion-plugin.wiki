@@ -1,7 +1,7 @@
 ## Cromha expansion ones
 ### Empire Navy
 
-The Empire Navy, usually called The Empire or Cromha Empire is an military organization that rules all system that The Cromha Empire controls. They defend the empires systems in the core from the Syndicates and Pirates, but also from Empire Rebels, who often intercept Mineria colonnies transports. They are one of the most advanced military organization with their great ships and high tech outfits, that lets them dominate other major organizations in term of combat puissance. They created an Alliance in the year of 2973 with Hais, 
+The Empire Navy, usually called The Empire or Cromha Empire is an military organization that rules all system that The Cromha Empire controls. They defend the empires systems in the core from the Syndicates and Pirates, but also from Empire Rebels, who often intercept Mineria colonnies transports. They are one of the most advanced military organization with their great ships and high tech outfits, that lets them dominate other major organizations in term of combat puissance. They created an Alliance in the year of 2973 with Hais, Wanderers, Quargs and Remnants.
 
 ### The Mineria colonnies
 
