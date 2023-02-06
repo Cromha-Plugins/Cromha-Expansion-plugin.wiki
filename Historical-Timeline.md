@@ -1,3 +1,5 @@
+*I taken the original Historical Timeline from the official github endless sky wiki and i added the events that my plugin add for people who want more informations abut the plugin's lore*
+
 This timeline is provided mainly to assist with story writing, to make sure that all the story lines are in harmony with each other. This is the history of the galaxy as it is known to the player in the year 3013; over the course of the game the player may discover that certain things they took for historical fact turn out to be untrue, and that the history books have left out key information about the forces at work behind other events...
 
 * 2080: First human settlement on Mars.
@@ -126,6 +128,8 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2880: Lovelace Labs is established as a producer of defense systems for starships.
 
+* 2885: Discover of the advanced korath space, now named "The Empire Space" by the explorer Cromha; and installation of secrets colonnies in some system like Alpha Cromha or Astroid.
+
 * 2890: As a result of the increased planetary exploration, a hidden colony of Alphas who survived the Alpha War is discovered in the Dirt Belt. Because the Alphas have unstable genetics and most of their offspring have fatal gene combinations, they have not succeeded in growing larger than a group of about 50 people. While the Republic is trying to decide how to deal with them, they disappear from their colony, possibly into alien space.
 
 ***
@@ -138,8 +142,18 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2950: The space renaissance has spurred the creation of many other manufacturing companies, including Delta V, Tarazed, Betelgeuse Shipyards, and Megaparsec. This leads to increased creativity and variety in starship design.
 
+* 2970: Creation of the Empire Ringwolrd and the great alliance, but The Empire is still not officialy an government, only a Syndicate colonny for now.
+
+* 2980: End of the independance war of the Syndicate colonnies to become "The Empire"
+
 * 2980: Many Dirt Belt worlds are growing in population, but many of those worlds are barely habitable and too poor to afford terraforming. The gap between rich and poor worlds is growing.
+
+* 2990: War between the Kor Mereti and The Empire Navy. The Empire Navy lose but have plans of the Kor Mereti ships and outfits, creation of the today known Empire Navy ships and outfits.
 
 ***
 
 * 3000: The galaxy is beginning to slip into decadence, with megacorporations like the Syndicate once again gaining power. The Republic has made several unpopular decisions, including expensive licenses that make it hard to make a start as an independent pilot, and interstellar trade tariffs that weigh most heavily on low-value commodities such as food and clothing. This, combined with the Parliament structure that gives almost no voice to sparsely populated worlds, has led to an increase of anti-Republic sentiment.
+
+* 3010: The Empire Navy now controls the syndicate part of the human region called The Core.
+
+* 3015: Some Empire colonnies in the Deep region rebels and the "Empire Rebels" faction is officially created. The war begin the Empire Rebels and The Empire Navy begins. It's where the player begin.
