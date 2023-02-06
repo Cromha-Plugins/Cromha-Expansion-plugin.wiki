@@ -6,6 +6,6 @@
 ### Lore
 * Regions of the galaxy
 * [Governments & Major Factions](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Governments-&-Major-Factions)
-* Timeline of human space exploration & importants events
+* [Timeline of human space exploration & importants events](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Historical-Timeline)
 ### Misc
 * Other addons
