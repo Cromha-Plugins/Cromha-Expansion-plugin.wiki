@@ -7,9 +7,17 @@ The Empire Navy, usually called The Empire or Cromha Empire is an military organ
 
 The Mineria colonnies are in some way part of The Empire Navy. They are principally a products exportation company. They sell Mineria materials in the whole Empire Space for cheap prizes and also sell them to some allies to the Empire Navy. The Mineria colonnies are one of the richest organizations in the whole galaxy, they produced more than 4894B credits in the year of 3018. Contrarelly to the Merchants, their ships have great defenses and great cargo capacity. You can find them everywhere in the Empire Space.
 
+### Lifdot Industries
+
+The Lifdot Industries or more often called "The Empire Industries" are the differents industries that produces all the primal materials in the Empire and Far Empire Space. It is also an military science enterprise, they study many differents things in the galaxy, to imrpove the empire outfits and ships. They are the manufacturer of the Mineria colonnies. Of course the industry is based on the Lifdot system but also in the Prima Lifdot system, in the Korath Space.
+
 ### Empire Rebels
 
 The Empire Rebels are some type of Pirates that usually intercept Mineria colonnies convoits or even small Empire Navy fleets. They have highly advanced technologies and ships. They have advanced stations everywhere in the galaxy. They seems inoffensive like Pirates but they actually has a huge fleet and partizans that are everywhere in the galaxy from Free Worlds, Syndicate, Repulic and even in the Coalition. They  are some sort of Alliance or Coalition that fight to defeat The Empire.
+
+### The Great Alliance
+
+The Great Alliance is an union with The Empire, the Wanderer, the Remnant, the Quarg and the Hai. It is a pact betweeen this differents alien species and The Empire to protect the communication and all commercial stuff in the north space of the galaxy but also in the Ember Waste, to assure livraisons of primal materials to the Remnant, who are isolated of the galaxy. But also to protect Quargs from the Hielarchics and the Coalition.
 
 ## Vanilla ones
 ### Parliament
