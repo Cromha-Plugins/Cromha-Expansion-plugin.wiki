@@ -1,3 +1,25 @@
+Attribute| Value
+------|------
+Name| Empire Wardragon
+Image| ![image](https://user-images.githubusercontent.com/87318892/216770590-45de9859-3199-40e1-abf3-1f98b0f52251.png)
+Ship Class| Empire Warship
+Full Cost| 21,129,000
+No Outfit Cost| 3,000,000
+Shield| 75,400
+Hull| 30,065
+Mass| 260
+Drag| 7.7
+Fuel Capacity| 650
+Heat Dissipation| 0.12
+Required Crews| 55
+Bunks| 85
+Cargo Space| 85
+Outfit Space| 1300
+Weapon Capacity| 530
+Engine Capacity| 230
+Gun Ports| 12
+Turret Slots| 2
+
 ## Description
 *"The Empire Wardragon is an remix of the Quarg Wardragon. This is the official Empire Warship that they use. It has good outfits, a great cargo space and great velocity. It is perfect for interceptions, attack, defend or even escort missions."*
 
