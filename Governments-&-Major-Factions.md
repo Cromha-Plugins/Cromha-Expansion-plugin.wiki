@@ -9,7 +9,7 @@ The Mineria colonnies are in some way part of The Empire Navy. They are principa
 
 ### Lifdot Industries
 
-The Lifdot Industries or more often called "The Empire Industries" are the differents industries that produces all the primal materials in the Empire and Far Empire Space. It is also an military science enterprise, they study many differents things in the galaxy, to imrpove the empire outfits and ships. They are the manufacturer of the Mineria colonnies. Of course the industry is based on the Lifdot system but also in the Prima Lifdot system, in the Korath Space.
+The Lifdot Industries or more often called "The Empire Industries" are the differents industries that produces all the primal materials in the Empire and Far Empire Space. It is also an military science enterprise, they study many differents things in the galaxy, to imrpove the empire outfits and ships. They are the manufacturer of the Mineria colonnies. Of course the industry is based on the Lifdot system but also in the Prima Lifdot system, in the Korath Space. Recently, they started researches in the Ember Watse.
 
 ### Empire Rebels
 
