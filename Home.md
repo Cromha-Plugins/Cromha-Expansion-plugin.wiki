@@ -11,6 +11,6 @@ Welcome to my plugin's wiki! Whether you're just looking for more information ab
 * Major organizations and factions
 
 ### Contributing & Using the plugin
-* Keeping your plugin up-to-date
+* [Keeping your plugin up-to-date](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Keeping-Your-Plugin-Up-To-Date)
 * Contribute to the plugin
 * Debugging
