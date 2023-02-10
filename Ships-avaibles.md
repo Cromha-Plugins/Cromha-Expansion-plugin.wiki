@@ -16,7 +16,7 @@ Heavy Empire Destroyer| ![image](https://user-images.githubusercontent.com/87318
 Name| Image| Cost| Company
 ------|------|------|------
 Empire Bulker| ![image](https://user-images.githubusercontent.com/87318892/216771368-07879fb4-e1d9-4b7d-af1e-d12959ce12fe.png)| 3,205,000| Lifdot Industries
-Cargo Transporter| ![image](https://user-images.githubusercontent.com/87318892/216771406-528784b7-26fa-475a-bf52-1017c23ad61e.png)| 10,000| Mineria Colonnies factories
+Cargo Transporter| ![image](https://user-images.githubusercontent.com/87318892/216771406-528784b7-26fa-475a-bf52-1017c23ad61e.png)| 10,000| Mineria Colonnies Factories
 Fuel Pod| ![image](https://user-images.githubusercontent.com/87318892/216771448-a289d5da-55fd-4a5c-a022-796b14479461.png)| 10,000| Lifdot Industries
 ### Drone
 Name| Image| Cost| Company
