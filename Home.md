@@ -11,5 +11,5 @@ Welcome to my plugin's wiki! Whether you're just looking for more information ab
 * Major organizations and factions
 
 ### User & Contributor Guide
-* User guide
+* [User guide](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/User-Guide)
 * Contributor guide
