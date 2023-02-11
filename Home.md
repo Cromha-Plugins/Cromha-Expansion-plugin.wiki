@@ -10,6 +10,6 @@ Welcome to my plugin's wiki! Whether you're just looking for more information ab
 * Regions of human space
 * Major organizations and factions
 
-### Contributing & Using the plugin
-* [Keeping your plugin up-to-date](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Keeping-Your-Plugin-Up-To-Date)
-* Contribute to the plugin
+### User & Contributor Guide
+* User guide
+* Contributor guide
