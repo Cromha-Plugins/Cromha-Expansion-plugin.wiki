@@ -13,9 +13,7 @@ Run the installation bash script:
 
 It will ask you your endless sky plugins directory, go see [here](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins) to know what is your plugins directory.
 
- After you enter the valid plugins directory, it will do everything for you.
-
-Once it's done, you can launch your game and the plugin should be load.
+ After you enter the valid plugins directory, it will do everything for you. Once it's done, you can launch your game and the plugin should be load.
 
 ## Keeping the plugin up-to-date
 Keeping the plugin up-to-date is essential to get the latest bug fixes or latest addonds.
