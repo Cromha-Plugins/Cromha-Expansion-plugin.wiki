@@ -18,3 +18,15 @@ Here are some tips to code addons or create your own plugin:
 To contribute to the plugin, you can fork the main branch in the github repository and do your changes to the code then create a pull request that the staff will check.
 
 You can still code the wiki locally and create a pull request from your local repo but we recommend doing this on github, it's easier.
+
+## Using the scripts
+In my plugin, I left some bash scripts to help you code faster and test your code faster.
+
+* update.sh:
+  * It lets you update your local repo from the main branch of the github repository.
+
+* .devs/run.sh
+  * It lets you install you changes in your local repository directly to your endless sky plugins directory to test your code out after.
+
+* .devs/push.sh
+  * It lets you push your local changes to a branch named "patch" (*by default but you can chnge it by changin the content of the .branchname file in the .devs directory*) and then merge the branch path to the main branch. It will only work if your account have the permissions to write in the github repository, if you don't, it's useless.
