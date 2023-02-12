@@ -2,7 +2,6 @@ Welcome to my plugin's wiki! Whether you're just looking for more information ab
 
 ## Wiki navigation
 ### Gameplay
-* [Player's manual](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Player's-Manual)
 * [Community Glossary](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Community-Glossary)
 * Empire mission & Empire Storyline
 * [Outfits Avaibles](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Outfits-avaibles)
