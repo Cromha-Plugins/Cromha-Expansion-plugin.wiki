@@ -10,7 +10,7 @@ Here are some tips to code addons or create your own plugin:
 
 * Add some more details to your addons, to make it more interesting.
 
-* Check the "todo.odt" file for having a full list of what has to be done in the plugin.
+* Check the differents projects in the github repositories to know for what we need help or to find some projects that interest you.
 
 * Use the github wiki if there is something you're not sure about.
 
