@@ -4,7 +4,8 @@ In my plugin, there are severals differents interesting ships added. From destro
 ### Empire Warship
 Name| Image| Cost| Company
 ------|------|------|------
-[Empire Wardragon](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-Wardragon)| ![image](https://user-images.githubusercontent.com/87318892/216770590-45de9859-3199-40e1-abf3-1f98b0f52251.png)| 3,000,000| Lifdot Industries
+[Empire Wardragon](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-Wardragon)| ![image](https://user-images.githubusercontent.com/87318892/216770590-45de9859-3199-40e1-abf3-1f98b0f52251.png)| 18,126,000| Lifdot Industries
+Empire Skylark| 16,306,000| Lifdot Industries
 ### Destroyer
 Name| Image| Cost| Company
 ------|------|------|------
