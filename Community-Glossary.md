@@ -22,14 +22,14 @@ Combat Rating  | A sort of reputation that measures your combat experience. Infl
 DPS            | Damage per Second. |
 Escort         | Can refer to either ships that are part of the player's fleet, or ships that are a part of a mission and follow the player. |
 Farming        | Taking some repeated action over a length of time in order to achieve a goal (e.g. obtaining a large number of some outfit, credits, or reputation). |
-\<first> \<last> | The player character. ([See text replacements](CreatingMissions#replacement))|
+\<first> \<last> | The player character.|
 FW             | Free Worlds. |
 Kiting         | Maneuvering such that you can attack your enemy while they cannot attack you. |
 Minmax         | Minimizing undesired stats or attributes while maximizing desired stats or attributes. |
 Piracy Threat  | How attractive your fleet is to raids by pirates, increased by how much cargo space you have and decreased by the total DPS of your fleet. |
-Plugin         | A collection of text files and possibly images and sounds used for expanding or modifying the base game. ([See the creating plugins page](CreatingPlugins))|
+Plugin         | A collection of text files and possibly images and sounds used for expanding or modifying the base game. |
 RNG            | Random Number Generator. Abbreviation usually used in contexts where luck is needed to accomplish something (like capturing a ship with low odds.) |
 Save scumming  | Repeatedly reloading a save file until achieving the desired results. |
-Tiers          | A non-linear measure of strength used to compare factions. ([See the story ideas page.](StoryIdeas)) |
+Tiers          | A non-linear measure of strength used to compare factions.|
 Tribute        | Dominating a world to receive a daily amount of credits from them. |
 WS             | World-Ship. |
