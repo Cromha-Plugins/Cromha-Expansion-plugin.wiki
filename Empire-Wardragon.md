@@ -3,8 +3,8 @@ Attribute| Value
 Name| Empire Wardragon
 Image| ![image](https://user-images.githubusercontent.com/87318892/216770590-45de9859-3199-40e1-abf3-1f98b0f52251.png)
 Ship Class| Empire Warship
-Full Cost| 21,129,000
-No Outfit Cost| 3,000,000
+Full Cost| 18,329,000
+No Outfit Cost| 200,000
 Shield| 75,400
 Hull| 30,065
 Mass| 260
