@@ -17,7 +17,7 @@ The Empire Rebels are some type of Pirates that usually intercept Mineria colonn
 
 ### The Great Alliance
 
-The Great Alliance is an union with The Empire, the Wanderer, the Remnant, the Quarg and the Hai. It is a pact betweeen this differents alien species and The Empire to protect the communication and all commercial stuff in the north space of the galaxy but also in the Ember Waste, to assure livraisons of primal materials to the Remnant, who are isolated of the galaxy. But also to protect Quargs from the Hielarchics and the Coalition.
+The Great Alliance is an union with The Empire, the Wanderer, the Remnant, the Quarg and the Hai. It is a pact betweeen this differents alien species and The Empire to protect the communication and all commercial stuff in the north space of the galaxy but also in the Ember Waste, to assure livraisons of primal materials to the Remnant, who are isolated of the galaxy. But also to protect Quargs from the Hielarchics and the Coalition. But for The Empire, it is just a way to protect themselves from all Korath species like Kor Sestor, Kor Mereti and Kor Efreti, hostile Korath species that attack them often in the Empire Space.
 
 ## Vanilla ones
 ### Parliament
