@@ -17,11 +17,7 @@ Welcome to my plugin's wiki! Whether you're just looking for more information ab
 * [Timeline of human space exploration & importants events](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Historical-Timeline)
 
 ### Community
-* [Github discussions](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/discussions)
-* [Report bugs & requests new features](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/issues)
 * [User guide](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/User-Guide)
-
-### Contributing
 * [Contributor Guide](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide)
-* [Github discussions](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/discussions)
 * [Report bugs & requests new features](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/issues)
+* [Github discussions](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/discussions)
