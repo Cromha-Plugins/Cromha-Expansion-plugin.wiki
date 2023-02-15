@@ -148,7 +148,7 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2980: Many Dirt Belt worlds are growing in population, but many of those worlds are barely habitable and too poor to afford terraforming. The gap between rich and poor worlds is growing.
 
-* 2990: War between the Kor Mereti and The Empire Navy. The Empire Navy lose but have plans of the Kor Mereti ships and outfits, creation of the today known Empire Navy ships and outfits.
+* 2990: War between the Kor Sestor and The Empire Navy. The war is still not ended, but the Empire happened to capture some Kor Sestor ships, they started studying their ships and technologies to design the today knows Empire Destroyers. 
 
 ***
 
@@ -156,4 +156,4 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 3010: The Empire Navy now controls the syndicate part of the human region called The Core.
 
-* 3015: Some Empire colonnies in the Deep region rebels and the "Empire Rebels" faction is officially created. The war begin the Empire Rebels and The Empire Navy begins. It's where the player begin.
+* 3015: Some Empire colonnies in the Deep region rebels and the "Empire Rebels" faction is officially created. Tensions begin the Empire Rebels and The Empire Navy begins. It's where the player begin.
