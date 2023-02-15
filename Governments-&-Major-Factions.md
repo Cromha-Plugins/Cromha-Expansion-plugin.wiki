@@ -1,25 +1,28 @@
-## Cromha expansion ones
+# Cromha expansion ones
+
+## Cromha Incorporation
 ### Empire Navy
 
-The Empire Navy, usually called The Empire or Cromha Empire is an military organization that rules all system that The Cromha Empire controls. They defend the empires systems in the core from the Syndicates and Pirates, but also from Empire Rebels, who often intercept Mineria colonnies transports. They are one of the most advanced military organization with their great ships and high tech outfits, that lets them dominate other major organizations in term of combat puissance. They created an Alliance in the year of 2973 with Hais, Wanderers, Quargs and Remnants.
+The Empire Navy, usually called The Empire or Cromha Empire is an military organization that rules all system that The Cromha Empire controls. They defend the empires systems in the core from the Syndicates and Pirates, but also from Empire Rebels, who often intercept Mineria colonnies transports. They are one of the most advanced military organization with their great ships and high tech outfits, that lets them dominate other major organizations in term of combat power. They created an Alliance in the year of 2973 with Hais, Wanderers, Quargs and Remnants.
 
 ### The Mineria colonnies
 
-The Mineria colonnies are in some way part of The Empire Navy. They are principally a products exportation company. They sell Mineria materials in the whole Empire Space for cheap prizes and also sell them to some allies to the Empire Navy. The Mineria colonnies are one of the richest organizations in the whole galaxy, they produced more than 4894B credits in the year of 3018. Contrarelly to the Merchants, their ships have great defenses and great cargo capacity. You can find them everywhere in the Empire Space.
+The Mineria colonnies are in some way part of The Empire Navy. They are principally a products exportation company. They sell Mineria materials in the whole Empire Space for cheap prizes and also sell them to some allies to the Empire Navy. The Mineria colonnies are one of the richest organizations in the whole galaxy, they produced more than 4894B credits in the year of 3018. Contrarily to the Merchants, their ships have great defenses and great cargo capacity. You can find them everywhere in the Empire Space.
 
 ### Lifdot Industries
 
-The Lifdot Industries or more often called "The Empire Industries" are the differents industries that produces all the primal materials in the Empire and Far Empire Space. It is also an military science enterprise, they study many differents things in the galaxy, to imrpove the empire outfits and ships. They are the manufacturer of the Mineria colonnies. Of course the industry is based on the Lifdot system but also in the Prima Lifdot system, in the Korath Space. Recently, they started researches in the Ember Watse.
+The Lifdot Industries or more often called "The Empire Industries" are the different industries that produces all the primal materials in the Empire and Far Empire Space. It is also an military science enterprise, they study many different things in the galaxy, to improve the empire outfits and ships. They are the manufacturer of the Mineria colonnies. Of course the industry is based on the Lifdot system but also in the Prima Lifdot system, in the Korath Space. Recently, they started researches in the Ember Watse.
 
+## Rebel organization
 ### Empire Rebels
 
-The Empire Rebels are some type of Pirates that usually intercept Mineria colonnies convoits or even small Empire Navy fleets. They have highly advanced technologies and ships. They have advanced stations everywhere in the galaxy. They seems inoffensive like Pirates but they actually has a huge fleet and partizans that are everywhere in the galaxy from Free Worlds, Syndicate, Repulic and even in the Coalition. They  are some sort of Alliance or Coalition that fight to defeat The Empire.
+The Empire Rebels are some type of Pirates that usually intercept Mineria colonnies convoit or even small Empire Navy fleets. They have highly advanced technologies and ships. They have advanced stations everywhere in the galaxy. They seems inoffensive like Pirates but they actually has a huge fleet and partizans that are everywhere in the galaxy from Free Worlds, Syndicate, Repulic and even in the Coalition. They  are some sort of Alliance or Coalition that fight to defeat The Empire.
 
-### The Great Alliance
+## The Great Alliance
 
-The Great Alliance is an union with The Empire, the Wanderer, the Remnant, the Quarg and the Hai. It is a pact betweeen this differents alien species and The Empire to protect the communication and all commercial stuff in the north space of the galaxy but also in the Ember Waste, to assure livraisons of primal materials to the Remnant, who are isolated of the galaxy. But also to protect Quargs from the Hielarchics and the Coalition. But for The Empire, it is just a way to protect themselves from all Korath species like Kor Sestor, Kor Mereti and Kor Efreti, hostile Korath species that attack them often in the Empire Space.
+The Great Alliance is an union with The Empire, the Wanderer, the Remnant, the Quarg and the Hai. It is a pact between this referents alien species and The Empire to protect the communication and all commercial stuff in the north space of the galaxy but also in the Ember Waste, to assure deliveries of primal materials to the Remnant, who are isolated of the galaxy. But also to protect Quargs from the Hielarchics and the Coalition. But for The Empire, it is just a way to protect themselves from all Korath species like Kor Sestor, Kor Mereti and Kor Efreti, hostile Korath species that attack them often in the Empire Space.
 
-## Vanilla ones
+# Vanilla ones
 ### Parliament
 
 The Republic is government by elected members of Parliament. Worlds with large populations may have several representatives. In regions of space where planets are sparsely populated, a single member of parliament may represent an entire sector. Members of parliament are almost always elected from among the very wealthiest people, because of the cost of frequent space travel and other expenses associated with running a political campaign. Some people say that Parliament is entirely dominated by the Syndicate and the rich Paradise worlds, and does not look out for the interests of the poorer planets.
