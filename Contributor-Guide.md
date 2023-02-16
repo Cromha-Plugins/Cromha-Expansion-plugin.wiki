@@ -1,5 +1,57 @@
+# Menu:
+* Request feature & Report bugs
+  * Reporting bugs
+  * Requesting Features
+* Adding your own code
+  * Coding Features & Add-ons
+  * Apply your code to the base plugin
+  * Using the scripts
+
+# Request feature & Report bugs
+## Reporting bugs
+You can report bugs by opening an issue [here](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/issues). Then select the "bug report" option. It will automatically create a pattern to help you making the report clearer. We will answer you the fastest possible and solve the bug.
+
+It will look like something like this:
+
+    **Describe the bug**
+    A clear and concise description of what the bug is.
+
+    **To Reproduce**
+    Steps to reproduce the behavior:
+    1. Go to '...'
+    2. Click on '....'
+    3. Scroll down to '....'
+    4. See error
+
+    **Expected behavior**
+    A clear and concise description of what you expected to happen.
+
+    **Screenshots**
+    If applicable, add screenshots to help explain your problem.
+
+    **Additional context**
+    Add any other context about the problem here.
+
+## Requesting Features
+You can also request features threw the issues menu on the github repository that you can find [here](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/issues). Open an issue and select the "Feature Request" option. It will automatically create a pattern to help you improve your request and make it clearer to us.
+
+It will look like something like this:
+
+    **Is your feature request related to a problem? Please describe.**
+    A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+
+    **Describe the solution you'd like**
+    A clear and concise description of what you want to happen.
+
+    **Describe alternatives you've considered**
+    A clear and concise description of any alternative solutions or features you've considered.
+
+    **Additional context**
+    Add any other context or screenshots about the feature request here.
+
+
 # Adding your own code
-## Coding Features & Addons
+## Coding Features & Add-ons
 To code features in the base plugin, you can check the [endless sky github wiki](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins) to learn how to code things in the [endless sky data format](https://github.com/endless-sky/endless-sky/wiki/DataFormat).
 
 Here are some tips to code addons or create your own plugin:
