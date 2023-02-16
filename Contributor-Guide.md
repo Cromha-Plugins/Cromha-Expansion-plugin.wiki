@@ -1,3 +1,4 @@
+# Adding your own code
 ## Coding Features & Addons
 To code features in the base plugin, you can check the [endless sky github wiki](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins) to learn how to code things in the [endless sky data format](https://github.com/endless-sky/endless-sky/wiki/DataFormat).
 
@@ -14,7 +15,7 @@ Here are some tips to code addons or create your own plugin:
 
 * Use the github wiki if there is something you're not sure about.
 
-## Contributing to the plugin
+## Apply your code to the base plugin
 To contribute to the plugin, you can fork the main branch in the github repository and do your changes to the code then create a pull request that the staff will check.
 
 You can still code the wiki locally and create a pull request from your local repo but we recommend doing this on github, it's easier.
