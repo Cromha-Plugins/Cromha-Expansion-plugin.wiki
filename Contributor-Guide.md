@@ -2,10 +2,10 @@
 * [Request feature & Report bugs](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide#request-feature--report-bugs)
   * [Reporting bugs](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide#reporting-bugs)
   * [Requesting Features](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide#requesting-features)
-* [Adding your own code]()
-  * [Coding Features & Add-ons]()
-  * [Apply your code to the base plugin]()
-  * [Using the scripts]()
+* [Adding your own code](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide#adding-your-own-code)
+  * [Coding Features & Add-ons](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide#coding-features--add-ons)
+  * [Apply your code to the base plugin](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide#apply-your-code-to-the-base-plugin)
+  * [Using the scripts](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide#using-the-scripts)
 
 # Request feature & Report bugs
 ## Reporting bugs
