@@ -5,11 +5,11 @@ First, clone the github repository into any directory in your computer:
     git clone https://github.com/OcelotWalrus/Cromha-Expansion-plugin.git
 
 ### Step2:
-Run the installation bash script:
+Run the installation python script:
 
-    chmod +x install.sh
+    chmod +x install.py
 
-    sh install.sh
+    ŷthon install.py
 
 It will ask you your endless sky plugins directory, go see [here](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins) to know what is your plugins directory.
 
