@@ -75,10 +75,10 @@ You can still code the wiki locally and create a pull request from your local re
 ## Using the scripts
 In my plugin, I left some bash scripts to help you code faster and test your code faster.
 
-* update.sh:
+* update.sh or update.bat:
   * It lets you update your local repo from the main branch of the github repository.
 
-* .devs/run.sh
+* .devs/run.py
   * It lets you install you changes in your local repository directly to your endless sky plugins directory to test your code out after.
 
 * .devs/push.sh
