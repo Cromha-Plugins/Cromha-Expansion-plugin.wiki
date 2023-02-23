@@ -9,7 +9,7 @@ Run the installation python script:
 
     chmod +x install.py
 
-    ŷthon install.py
+    python install.py
 
 It will ask you your endless sky plugins directory, go see [here](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins) to know what is your plugins directory.
 
@@ -20,8 +20,8 @@ Keeping the plugin up-to-date is essential to get the latest bug fixes or latest
 
 You can simply do that by running the "update" bash script:
 
-    chmod +x update.sh
+    chmod +x update.py
 
-    sh update.sh
+    python update.py
 
 It will do everything for you and once the script is done, you're good to go!
