@@ -11,10 +11,10 @@ The Far Empire Space is a large region governed by The Empire Navy. Most of the 
 ### The Core
 The Core is a collection of systems in the eastern region of human space. The majority of the Core is controlled by the Syndicate, a massive megacorporation that is the largest employer in Republic space and since the year of 3010, the systems of Alpha Hydri, Sheratan, Polaris, Achernar, Alpheratz and Ruchbah are under the government of The Cromha Empire. While the Syndicate is part of the Republic, it has a great deal of autonomy, to the point that the Core is largely patrolled by the Syndicate's private security forces instead of the Republic Navy.
 
-The Syndicate is not the only power in the Core; the northern and southern regions are home to several pirate worlds, while the eastern and northeastern regions are occasionally subject to raids from the Korath, an alien species that resides in the galactic core.
+The Syndicate is not the only power in the Core; the northern and southern regions are home to several pirate worlds, while the eastern and northeastern regions are occasionally subject to raids from the Korath, an alien species that resides in the galactic core. The Empire Navy created a jump tunnel (wormhole) in the Alpha Hydri system to connect it to the Alpha Cromha system in the Empire Space.
 
 ### The Deep
-The Deep is a highly advanced region with planets that are all named for locations in Norse mythology. The Deep is one of the safest and most advanced regions of human space. Shipyards and outfitters in the Deep offer some technology that is unique in human space, such as atomic engines, heavy laser weapons, and armscoops.
+The Deep is a highly advanced region with planets that are all named for locations in Norse mythology. The Deep is one of the safest and most advanced regions of human space. Shipyards and outfitters in the Deep offer some technology that is unique in human space, such as atomic engines, heavy laser weapons, and armscoops. The Empire Navy created a jump tunnel (wromhole) in the Markeb system to connect to the Lifdot system in the Empire Space.
 
 ### The Paradise Worlds
 The Paradise Wolrds is one of the wealthiest regions in human space, but it also contains extreme inequality.
@@ -39,8 +39,32 @@ The South is a collection of systems in the southern regions of human space. Lik
 
 Humans are not the only species to colonize the South; the easternmost region is controlled by the Quarg, a powerful and ancient alien race that humans made contact with centuries ago.
 
-### The Pirate Worlds
-
-
 ### Near Earth
 Earth is the homeworld of humanity, and is now the capital planet of the Republic. Earth is densely populated with about twenty billion inhabitants, far more than any other human planet (the next closest is Chiron with ten billion). It mostly relies on food shipments from the Dirt Belt. Earth is not a great place to live, and many people want to leave the planet.
+
+### Wanderer Space
+Wanderer Space is a region to the north of Human and Hai space that is home to the Wanderers, a species of birdlike aliens. Wanderer Space is normally only accessible through the use of a Jump Drive; however, a wormhole connects it to Korath during the Wanderer Storyline. The Empire Navy created a jump tunnel (wormhole) in the north uninhabited system of the Wanderer Space to connect to the Wel'y system in the Far Empire Space.
+
+### Hai Space
+Hai Space is a region in the northeast of human space that is home to the Hai, a species of squirrel-like aliens. Since the Cromha Empire established in the Korath Space now called Empire Space, many new systems that connect the actual Empire Space and the old Korath Space to the Hai Space. It make so the Cromha Empire can exchange with the Hai. It let them share technology and commodities.
+
+### Sayrds
+The Saryds are one of the spacefaring species of the Coalition. They occupy the south-western area of Coalition space. The ships they have are light and heavy freighters. 
+
+### Kimek
+The Kimek are one of the three spacefaring species in the Coalition. They occupy the northern end of Coalition space. Interestingly, the northern end is also where hints of rebellion is mentioned on planets. All of the members of the Coalition have equal representation in the Heliarch.
+
+### Arachi
+he Arachi are one of the three species of the Coalition. They occupy the south-eastern part of Coalition space, which is the area bordering human space. They specialize in making freighters.
+
+### The Ember Waste
+The Ember Waste can be separated into four main sections. Each section is filled with dying red stars, along with a rough red background mist quite unlike the calm blue found elsewhere in the galaxy.
+
+The Ember Waste has two system hazards. It has a constant increased heat as well as occasional storms which deal ion damage and also shield and hull damage.
+
+Crossing the Ember Waste requires many consecutive jumps, even with the wormhole chains assisting. However, ramscoops are generally more efficient within the Waste, since the many old stars generate high amounts of solar wind. The Empire Navy created a jump tunnel in the Pantica system that connect to the Solifar system in the north of the Empire-Korath Space. They also have an Empire Remnant Embassade station in the pantica system that allow them to keep contact with the Remnant.
+
+### The Graveyard
+The Graveyard is divided into two main sections, the north and the south, which are connected only by wormholes. Like the neighboring Ember Waste, it is a wasteland, with the remnants of dead civilizations.
+
+Systems in the Graveyard have two system hazards. They have a constant increased heat as well as occasional storms which deal ion damage and also shield and hull damage. If the player go enough in the Empire Storyline, a station called "Black Manta Spacial Dock" will appear in the Delia system in the north part of the Graveyard.
