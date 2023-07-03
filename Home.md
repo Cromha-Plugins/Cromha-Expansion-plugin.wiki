@@ -19,5 +19,5 @@ Welcome to my plugin's wiki! Whether you're just looking for more information ab
 ### Community
 * [User guide](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/User-Guide)
 * [Contributor Guide](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide)
-* [Report bugs & requests new features](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/issues)
+* [Report bugs & requests new features](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide#request-feature--report-bugs)
 * [Github discussions](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/discussions)
