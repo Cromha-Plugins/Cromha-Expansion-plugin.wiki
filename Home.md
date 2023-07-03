@@ -1,4 +1,4 @@
-Welcome to my plugin's wiki! Whether you're just looking for more information about the plugin lore or searching help because you have a bug or you just wonder what does this plugin add and how every outfits and ships works; this wiki is here to help you out. There are additionnal links on the sidebar. Any feedback or everything else is welcome! **THE WIKI IS ACTUALLY OUTDATED, I WILL UPDATE IT SOON**
+Welcome to my plugin's wiki! Whether you're just looking for more information about the plugin lore or searching help because you have a bug or you just wonder what does this plugin add and how every outfits and ships works; this wiki is here to help you out. There are additionnal links on the sidebar. Any feedback or everything else is welcome! **THE GAMEPLAY CATEGORY IS NOT FINISHED AND OUTDATED. IT IS CURRENTLY IN WORK**
 
 ## Wiki navigation
 ### Gameplay
