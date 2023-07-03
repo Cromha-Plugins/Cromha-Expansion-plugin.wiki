@@ -69,6 +69,8 @@ To code features in the base plugin, you can check the [endless sky github wiki]
 The best way to contribute is [creating a fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) of the main branch and code in this forked repository.
 Note that you can create your own codespace and work on it if you prefer.
 
+**You will find useful links to help you coding faster and better on the [discord server](https://discord.com/invite/tafa8dVH5Q)**
+
 Here are some tips to code addons or create your own plugin:
 * Always check the "errors.txt" file in your endless sky directory to find possible coding errors made by you or other contributors.
 
