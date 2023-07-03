@@ -63,6 +63,10 @@ It will look like something like this:
 
 
 # Adding your own code
+First thing first, to contribute to the plugin you have three options: either coding your own idea and create a pull request, either create a feature request but not code it or last, helping on opened bug reports or feature requests.
+
+To check if you can help coding anything, go to the [project](https://github.com/users/OcelotWalrus/projects/5/views/1) and check for issues with the "help wanted" label. You can propose your help here. Even if there is no "help wanted" label, you can still propose your help, all contribution is welcome!
+
 ## Coding Features & Add-ons
 To code features in the base plugin, you can check the [endless sky github wiki](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins) to learn how to code things in the [endless sky data format](https://github.com/endless-sky/endless-sky/wiki/DataFormat).
 
