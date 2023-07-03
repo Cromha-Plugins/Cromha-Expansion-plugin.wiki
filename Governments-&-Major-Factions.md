@@ -5,6 +5,10 @@
 
 The Empire Navy, usually called The Empire or Cromha Empire is an military organization that rules all system that The Cromha Empire controls. They defend the empires systems in the core from the Syndicates and Pirates, but also from Empire Rebels, who often intercept Mineria colonnies transports. They are one of the most advanced military organization with their great ships and high tech outfits, that lets them dominate other major organizations in term of combat power. They created an Alliance in the year of 2973 with Hais, Wanderers, Quargs and Remnants.
 
+### Empire Merchants
+
+The Empire Merchant is kind of an global organization like the Mineria colonnies, an organization that gives rights for trading, space traveling to people who are part of it. The difference with the Mineria colonnies is that, they are not a government and they don't own any system, planet or station. Everyone that comes from everywhere can be part of this organization and start they journey in the Empire Space not as an Empire worker, employee or anything like that but as a free Merchant.
+
 ### The Mineria colonnies
 
 The Mineria colonnies are in some way part of The Empire Navy. They are principally a products exportation company. They sell Mineria materials in the whole Empire Space for cheap prizes and also sell them to some allies to the Empire Navy. The Mineria colonnies are one of the richest organizations in the whole galaxy, they produced more than 4894B credits in the year of 3018. Contrarily to the Merchants, their ships have great defenses and great cargo capacity. You can find them everywhere in the Empire Space.
