@@ -7,8 +7,6 @@ First, clone the github repository into any directory in your computer:
 ### Step2:
 Run the installation python script:
 
-    chmod +x install.py
-
     python install.py
 
 It will ask you your endless sky plugins directory, go see [here](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins) to know what is your plugins directory.
@@ -19,8 +17,6 @@ It will ask you your endless sky plugins directory, go see [here](https://github
 Keeping the plugin up-to-date is essential to get the latest bug fixes or latest addonds.
 
 You can simply do that by running the "update" bash script:
-
-    chmod +x update.py
 
     python update.py
 
