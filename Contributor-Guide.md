@@ -9,51 +9,63 @@
 
 # Request feature & Report bugs
 ## Reporting bugs
-You can report bugs by opening an issue [here](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/issues). Then select the "bug report" option. It will automatically create a pattern to help you making the report clearer. We will answer you the fastest possible and solve the bug.
+You can report bugs by opening an issue [here](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/issues). Then select the "bug report" option. It will automatically create a pattern to help you making the report clearer. I will try my best to answer you the fastest possible and solve the bug.
 
 It will look like something like this:
+```
+<!--⚠️⚠️Do not delete text that are in brackets. It's here to help you and they will disappear when you will post the issue⚠️⚠️-->
 
-    **Describe the bug**
-    A clear and concise description of what the bug is.
+**Describe the bug**
+<Describe with the most words possible the bug that occurred.>
 
-    **To Reproduce**
-    Steps to reproduce the behavior:
-    1. Go to '...'
-    2. Click on '....'
-    3. Scroll down to '....'
-    4. See error
+**To Reproduce**
+<Write the steps to reproduce the behavior. You can add or delete existing steps.>
+1. Go to '...'
+2. Click on '....'
+3. Scroll down to '....'
+4. See error
 
-    **Expected behavior**
-    A clear and concise description of what you expected to happen.
+**Expected behavior**
+<!--Describe what was supposed to happen instead of what happened to you. If not, delete this part.-->
 
-    **Screenshots**
-    If applicable, add screenshots to help explain your problem.
+**Screenshots**
+<!--Add at least 1 to 3 screenshots if possible. It will help to understand more your problem. Delete this part if you don't have any screenshots-->
 
-    **Additional context**
-    Add any other context about the problem here.
+**Game Logs**
+<!--Drag & Drop your endless-sky logs file. It should be in your [endless-sky folder](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins) and it is called "errors.txt".-->
+
+**Additional context**
+<!--You can add additional context if you want. If not, delete this part.-->
+```
 
 ## Requesting Features
 You can also request features threw the issues menu on the github repository that you can find [here](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/issues). Open an issue and select the "Feature Request" option. It will automatically create a pattern to help you improve your request and make it clearer to us.
 
 It will look like something like this:
 
-    **Is your feature request related to a problem? Please describe.**
-    A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+```
+<!--⚠️⚠️Do not delete text that are in brackets. It's here to help you and they will disappear when you will post the issue⚠️⚠️-->
 
-    **Describe the solution you'd like**
-    A clear and concise description of what you want to happen.
+**Is your feature request related to a problem? Please describe.**
+<!--A clear and concise description of what the problem is. Ex. I'm always frustrated when [...] If your feature is not related to a problem delete this part.-->
 
-    **Describe alternatives you've considered**
-    A clear and concise description of any alternative solutions or features you've considered.
+**Describe the solution you'd like**
+<!--A clear and concise description of what you want to happen or what you would like to add. You can add code blocks, screenshots or draws to explain yourself.-->
 
-    **Additional context**
-    Add any other context or screenshots about the feature request here.
+**Describe alternatives you've considered**
+<!--A clear and concise description of any alternative solutions or features you've considered. if there is none, delete this part.-->
+
+**Additional context**
+<!--You can add additional context if you want. If not, delete this part.-->
+
+```
 
 
 # Adding your own code
 ## Coding Features & Add-ons
 To code features in the base plugin, you can check the [endless sky github wiki](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins) to learn how to code things in the [endless sky data format](https://github.com/endless-sky/endless-sky/wiki/DataFormat).
 
+The best way to contribute is [creating a fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) of the main branch and code in this forked repository.
 Note that you can create your own codespace and work on it if you prefer.
 
 Here are some tips to code addons or create your own plugin:
@@ -70,21 +82,8 @@ Here are some tips to code addons or create your own plugin:
 * Use the github wiki if there is something you're not sure about.
 
 ## Apply your code to the base plugin
-To contribute to the plugin, you can fork the main branch in the github repository and do your changes to the code then create a pull request that the staff will check.
+You can simply create a pull request that merge the branch where you created your work (a forked or a local repository of you) to the 'devs' branch. If you've done everything right, I should review the pull request and maybe add your very own code to the plugin.
 
-You can still code the wiki locally and create a pull request from your local repo but we recommend doing this on github, it's easier.
+## Using the tools at 'devs/'
 
-## Using the scripts
-In my plugin, I left some bash scripts to help you code faster and test your code faster.
-
-* update.sh or update.bat:
-  * It lets you update your local repo from the main branch of the github repository.
-
-* .devs/run.py
-  * It lets you install you changes in your local repository directly to your endless sky plugins directory to test your code out after.
-
-* .devs/push.sh
-  * It lets you push your local changes to a branch that you can choose. It will only work if your account have the permissions to write in the github repository, if you don't, it's useless.
-
-* .devs/update.py
-  * Instead of updating the local repo and pushing the updates to the endless sky plugin directory, this will just update the local repo.
+You may have noticed a ['devs/'](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/tree/main/devs) directory in the root repository. It is a folder I created especially for contributors and myself. It contains lot of useful programs, scripts and documents that can help you code any Endless Sky plugin. You can find a README.md file in this folder that will explain everything in more details.
