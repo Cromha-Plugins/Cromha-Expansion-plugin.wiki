@@ -1,4 +1,5 @@
 ## Complete installation guide
+**If at any time of the following processes, a bug or a problem occurs, you can [report a bug](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide#request-feature--report-bugs).**
 ### Step1:
 First, clone the github repository into any directory in your computer:
 
