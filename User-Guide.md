@@ -1,24 +1,48 @@
-## Complete installation guide
-**If at any time of the following processes, a bug or a problem occurs, you can [report a bug](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Contributor-Guide#request-feature--report-bugs).**
-### Step1:
-First, clone the github repository into any directory in your computer:
+## Plugins Installation
 
-    git clone https://github.com/OcelotWalrus/Cromha-Expansion-plugin.git
+*You can download other plugins [here](https://endless-sky.github.io/plugins.html)*
 
-### Step2:
-Run the installation python script:
+How do I download a mod?
+Downloading mods is simple. There are two ways of doing this, and only one must be done to successfully download a mod.
 
-    python install.py
+The first (and recommended way) requires you to find an already existing plugins folder that is in a different location than the rest of the Endless Sky files. That folder can be found here (**if you don't have any of these folders, check [this](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins)**):
 
-It will ask you your endless sky plugins directory, go see [here](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins) to know what is your plugins directory.
+    Linux: ~/.local/share/endless-sky/
+    Windows: C:\Users\[Your user name here]\AppData\Roaming\endless-sky\
+    Mac OS X: ~/Library/ApplicationSupport/endless-sky/
 
- After you enter the valid plugins directory, it will do everything for you. Once it's done, you can launch your game and the plugin should be load.
+The second way involves creating a new plugins folder within the Steam Endless Sky files:
 
-## Keeping the plugin up-to-date
-Keeping the plugin up-to-date is essential to get the latest bug fixes or latest addonds.
+    Locate your Endless Sky files. These can be located by navigating through your Steam library. Right click Endless Sky, go to "properties," go to "local files," then click "browse local files." This should open up the Endless Sky files on your computer.
+    Create a new folder within the Endless Sky folder. This folder should be named "Plugins." 
 
-You can simply do that by running the "update" bash script:
+It may be wise to have a desktop shortcut to these locations if you wish to install more mods later.
+Once you have either located the plugins folder or created your own, find whatever mod you want, download the given folder, and place it into the plugins folder. Downloaded mods must have at least a 'data/' directory and a 'about.txt' file inside of it, if there is none of that, it won't work.
 
-    python update.py
+Here is a template of a plugins folder:
 
-It will do everything for you and once the script is done, you're good to go!
+```
+plugins/
+|-- example-plugin/
+|   |-- data/
+|   |   |-- jobs.txt
+|   |	 ...
+|   |-- images/
+|   |   |-- ship/
+|   |   |   |-- example-ship.png
+|   |   |	 ...
+|   |	 ...
+|   |-- sounds/
+|   |   |-- ambient/
+|   |   |   |-- rain.mp3
+|   |   |	 ...
+|   |   |-- kaboom.wav
+|   |	 ...
+|   |-- about.txt
+|   |-- copyright
+|	 ...
+|-- other-plugin/
+	  ...
+```
+
+No other form of installation is needed. At this point, simply run Endless Sky and play, and the changes that the mod brings will be applied to your game automatically. 
