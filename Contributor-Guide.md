@@ -90,7 +90,3 @@ Here are some tips to code addons or create your own plugin:
 
 ## Apply your code to the base plugin
 You can simply create a pull request that merge the branch where you created your work (a forked or a local repository of you) to the 'devs' branch. If you've done everything right, I should review the pull request and maybe add your very own code to the plugin.
-
-## Using the tools at 'devs/'
-
-You may have noticed a ['devs/'](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/tree/main/devs) directory in the root repository. It is a folder I created especially for contributors and myself. It contains lot of useful programs, scripts and documents that can help you code any Endless Sky plugin. You can find a README.md file in this folder that will explain everything in more details.
