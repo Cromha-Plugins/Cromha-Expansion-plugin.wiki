@@ -17,14 +17,18 @@ The Mineria colonnies are in some way part of The Empire Navy. They are principa
 
 The Lifdot Industries or more often called "The Empire Industries" are the different industries that produces all the primal materials in the Empire and Far Empire Space. It is also an military science enterprise, they study many different things in the galaxy, to improve the empire outfits and ships. They are the manufacturer of the Mineria colonnies. Of course the industry is based on the Lifdot system but also in the Prima Lifdot system, in the Korath Space. Recently, they started researches in the Ember Watse.
 
-## Rebel organization
+## Organization
+## The Great Alliance
+
+The Great Alliance is an union with The Empire, the Wanderer, the Remnant, the Quarg and the Hai. It is a pact between this different alien species and The Empire to protect the communication and all commercial stuff in the north space of the galaxy but also in the Ember Waste, to assure deliveries of primal materials to the Remnant, who are isolated of the galaxy. But also to protect Quargs from the Hielarchics and the Coalition. But for The Empire, it is just a way to protect themselves from all Korath species like Kor Sestor, Kor Mereti and Kor Efreti, hostile Korath species that attack them often in the Empire Space.
+
 ### Empire Rebels
 
 The Empire Rebels are some type of Pirates that usually intercept Mineria colonnies convoit or even small Empire Navy fleets. They have highly advanced technologies and ships. They have advanced stations everywhere in the galaxy. They seems inoffensive like Pirates but they actually has a huge fleet and partizans that are everywhere in the galaxy from Free Worlds, Syndicate, Repulic and even in the Coalition. They  are some sort of Alliance or Coalition that fight to defeat The Empire.
 
-## The Great Alliance
-
-The Great Alliance is an union with The Empire, the Wanderer, the Remnant, the Quarg and the Hai. It is a pact between this different alien species and The Empire to protect the communication and all commercial stuff in the north space of the galaxy but also in the Ember Waste, to assure deliveries of primal materials to the Remnant, who are isolated of the galaxy. But also to protect Quargs from the Hielarchics and the Coalition. But for The Empire, it is just a way to protect themselves from all Korath species like Kor Sestor, Kor Mereti and Kor Efreti, hostile Korath species that attack them often in the Empire Space.
+# Groups Of People
+# Far Remnants
+The Far Remnants are a group of Remnant citizen that lives in the Empire Space. They started growing up near the 3010 years. They now govern a few systems it the Empire Space as well as in the Far Empire Space. It is for now a secret organization that only a few people in the Empire Authorities know about.
 
 # Vanilla ones
 ### Parliament
