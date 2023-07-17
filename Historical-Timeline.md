@@ -1,5 +1,7 @@
 *I taken the original Historical Timeline from the official github endless sky wiki and i added the events that my plugin add for people who want more informations abut the plugin's lore*
 
+The dates related to the Lumbarian Empire are not in-game yet, as there is much progress to do for that faction.
+
 This timeline is provided mainly to assist with story writing, to make sure that all the story lines are in harmony with each other. This is the history of the galaxy as it is known to the player in the year 3013; over the course of the game the player may discover that certain things they took for historical fact turn out to be untrue, and that the history books have left out key information about the forces at work behind other events...
 
 * 2080: First human settlement on Mars.
@@ -14,9 +16,15 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2200: Humanity is poised on the brink of an era of space exploration and colonization.
 
+* 2200: A space-exploration fleet is organized by a new company, the Lumbar Exploration Businesses.
+
+* 2205: Lumbar Exploration Businesses develops special engines that allows ships to travel using artificial wormholes. The Lumbarian fleet is launched.
+
 * 2210: A physicist named Charles Plot discovers charged particles traveling along a "gravitational slipstream" between the Sun and Alpha Centauri. He builds a device that allows objects to travel along that slipstream. The Plot device becomes the basis of the modern hyperdrive, allowing faster-than-light travel between certain stars.
 
 * 2240: All the star systems adjacent to Earth have been colonized.
+
+* 2245: A ragged fragment of the Lumbarian fleet reaches and colonizes the "Lumbaria" system. The engines are lost, along with their designs.
 
 * 2250: Powerful governments and corporations begin exploring the galaxy with long-range scout ships and unmanned drones, "prospecting" for prime planets.
 
@@ -25,6 +33,8 @@ This timeline is provided mainly to assist with story writing, to make sure that
 * 2270: Colonies have developed to the point where some interstellar trade is economically feasible.
 
 * 2280: Valhalla founds a second colony in the Deep, on Midgard.
+
+* 2285: The Lumbaria colony expands to a few nearby systems.
 
 * 2290: Colonies have spread to most systems within three or four jumps of Earth.
 
@@ -36,15 +46,21 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2310: A small anarchist colony is established on Freedom, far north of Sol.
 
+* 2315: The Lumbaria colony expands rapidly, and begins to get violent and territorial.
+
 * 2320: Scout ships on the southern rim first make contact with the Quarg. Although the Quarg do not appear to be hostile, their extreme technological superiority is threatening to many people.
 
 * 2330: Several governments have sent envoys to the Quarg, who are beginning to learn human languages. The Quarg help humans to establish a colony and embassy on Humanika.
+
+* 2335: An attack fleet from Sol and a few other colonies drives the now-named Lumbarian Empire back, protecting Earth.
 
 * 2340: Terraforming technology continues to advance, but it is still so complex that many attempts fail, sometimes destabilizing entire planetary ecosystems.
 
 * 2350: A coalition of billionaire philanthropists establishes several colonies in the southern galactic rim, with the stated goal of spreading out humanity enough that a war or major disaster in the Sol region of space will not drive the species extinct.
 
 * 2360: Invention of "repulsor" engines that work only within a gravity well, but make taking off from or landing on planets much easier.
+
+* 2370: Peace is made between the colonies and the Lumbarian Empire. It changes its name back to the Lumbara Colony.
 
 * 2380: As exoplanet mining begins to produce a seemingly inexhaustible income stream, several corporations have grown to the point where they are richer and more powerful than any government.
 
@@ -68,9 +84,9 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2500: After decades of war, instability, and piracy, interstellar commerce is breaking down. Individual star systems are increasingly isolated. A new "dark age" begins, with all except a few ruling elites living in poverty.
 
-* 2520: Slavery has become common, especially on the Rim.
+* 2520: Slavery has become common, especially on the Rim. The only place relatively free from it is the Lumbaria Colony.
 
-* 2530: Advances in terraforming allow the "paradise planets" west of Sol to begin fully customizing their climates. They become an island of prosperity and high technology. They are the one section of the galaxy that is safe from pirate attacks... but they also deal with pirates to buy slaves.
+* 2530: Advances in terraforming allow the "paradise planets" west of Sol to begin fully customizing their climates. They become an island of prosperity and high technology. They are the one section of the galaxy other than the"Lumbarian Expanse" that is safe from pirate attacks... but they also deal with pirates to buy slaves. There is some conflict between the "paradise planets" and the Lumbaria Colony.
 
 * 2550: In the Deep, which has been somewhat isolated from the rest of the galaxy, a coordinated popular uprising on several worlds results in the establishment of a democratic government.
 
@@ -84,7 +100,7 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2620: The caravan era begins. Heavily armed and technologically advanced merchant fleets from the Deep begin traveling throughout the galaxy. Wherever they travel, they spur economic development and connections between planets. Because the Dirt Belt is still mostly uninhabited, these fleets mostly travel either through the paradise worlds and past Earth to the Core, or down along the southern rim to visit Quarg space.
 
-* 2640: The rise of increasingly well-defended caravans has forced the pirates to join together into larger and larger war bands.
+* 2640: The rise of increasingly well-defended caravans has forced the pirates to join together into larger and larger war bands. This causes the Lumbaria Colony to shrink.
 
 * 2650: The Deep government increases spending on a public space navy to counteract piracy. Several "safe haven" orbital platforms are established in the more dangerous regions of the primary trade routes. These platforms also serve as refineries, harvesting deuterium from gas giants to refuel the caravans.
 
@@ -100,11 +116,13 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2730: The Republic is formed, initially comprising Earth, the Rim systems closest to Quarg space, and several Core systems close to Earth, plus the few Dirt Belt worlds that are already inhabited.
 
-* 2740: The Republic imposes trade embargoes on the Deep, the Syndicate, and the paradise worlds, exerting pressure on them to join the Republic.
+* 2740: The Republic imposes trade embargoes on the Deep, the Syndicate, the paradise worlds, and the Lumbaria Colony, exerting pressure on them to join the Republic.
 
 * 2750: After years of nonviolent protests by their citizens, the Syndicate worlds agree to join the Republic, with the local governments becoming democratic instead of being solely administered by the Syndicate itself. Many of the newly elected officials, however, have ties to the Syndicate.
 
 * 2760: The paradise worlds join the Republic, but with concessions that include a restructured Parliament where very populous worlds have greater representation, which gives the paradise planets considerable power.
+
+* 2765: The Lumbaria Colony joins the Republic and their former government becomes the head of the trading and exploration company, Lumbarian Exploits.
 
 * 2770: A new wave of colonization is beginning, in part because the terraforming tools of the paradise worlds have led people to believe that any planet can be made perfect for human habitation given enough time.
 
@@ -150,6 +168,8 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2990: War between the Kor Sestor and The Empire Navy. The war is still not ended, but the Empire happened to capture some Kor Sestor ships, they started studying their ships and technologies to design the today knows Empire Destroyers. 
 
+* 2995: After many years of biding their time, the now-rich Lumbarian Exploits company purchases back the Lumbaria system and begins to expand again. They name themselves the Lumbarian Empire.
+
 ***
 
 * 3000: The galaxy is beginning to slip into decadence, with megacorporations like the Syndicate once again gaining power. The Republic has made several unpopular decisions, including expensive licenses that make it hard to make a start as an independent pilot, and interstellar trade tariffs that weigh most heavily on low-value commodities such as food and clothing. This, combined with the Parliament structure that gives almost no voice to sparsely populated worlds, has led to an increase of anti-Republic sentiment.
@@ -159,3 +179,10 @@ This timeline is provided mainly to assist with story writing, to make sure that
 * 3010: A group of Remnant called the "Far Remnant" started growing up and developing in the Empire Space. They got a few systems with the help of The Empire. It is pretty secret, only a few people on the Empire Authorities are aware about this.
 
 * 3015: Some Empire colonnies in the Deep region rebels and the "Empire Rebels" faction is officially created. Tensions begin the Empire Rebels and The Empire Navy begins. It's where the player begin.
+
+***
+*I hope it's OK that I'm adding precise dates after the player starts.*
+
+* 3016: The Lumbarian Empire buys Sol with a *massive* sum of money. The Republic is replaced by the Lumbarian Empire.
+
+* 3016: Tension grows between the Lumbarian Empire and the Cromha Empire. War breaks out between them.
