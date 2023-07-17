@@ -26,8 +26,8 @@ The Great Alliance is an union with The Empire, the Wanderer, the Remnant, the Q
 
 The Empire Rebels are some type of Pirates that usually intercept Mineria colonnies convoit or even small Empire Navy fleets. They have highly advanced technologies and ships. They have advanced stations everywhere in the galaxy. They seems inoffensive like Pirates but they actually has a huge fleet and partizans that are everywhere in the galaxy from Free Worlds, Syndicate, Repulic and even in the Coalition. They  are some sort of Alliance or Coalition that fight to defeat The Empire.
 
-# Groups Of People
-# Far Remnants
+## Groups Of People
+### Far Remnants
 The Far Remnants are a group of Remnant citizen that lives in the Empire Space. They started growing up near the 3010 years. They now govern a few systems it the Empire Space as well as in the Far Empire Space. It is for now a secret organization that only a few people in the Empire Authorities know about.
 
 # Vanilla ones
