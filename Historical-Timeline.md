@@ -156,4 +156,6 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 3010: The Empire Navy now controls the syndicate part of the human region called The Core.
 
+* 3010: A group of Remnant called the "Far Remnant" started growing up and developing in the Empire Space. They got a few systems with the help of The Empire. It is pretty secret, only a few people on the Empire Authorities are aware about this.
+
 * 3015: Some Empire colonnies in the Deep region rebels and the "Empire Rebels" faction is officially created. Tensions begin the Empire Rebels and The Empire Navy begins. It's where the player begin.
