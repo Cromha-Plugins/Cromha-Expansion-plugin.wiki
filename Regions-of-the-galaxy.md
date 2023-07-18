@@ -7,6 +7,9 @@ The Far Empire Space is a large region governed by The Empire Navy. Most of the 
 
 ### The Rebels Deep
 
+### Lumbarian Space
+The Lumbarian Space covers a few systems in the Paradise Planets. It is governed by the Lumbarian Empire. No captains allied to the Cromha Empire are allowed to travel in it, and will be shot at sight.
+
 ## Vanilla ones
 ### The Core
 The Core is a collection of systems in the eastern region of human space. The majority of the Core is controlled by the Syndicate, a massive megacorporation that is the largest employer in Republic space and since the year of 3010, the systems of Alpha Hydri, Sheratan, Polaris, Achernar, Alpheratz and Ruchbah are under the government of The Cromha Empire. While the Syndicate is part of the Republic, it has a great deal of autonomy, to the point that the Core is largely patrolled by the Syndicate's private security forces instead of the Republic Navy.
