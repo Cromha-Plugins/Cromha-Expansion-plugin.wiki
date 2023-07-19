@@ -6,6 +6,7 @@ The Empire Space is an region governed entirely by The Empire Navy. It is an ric
 The Far Empire Space is a large region governed by The Empire Navy. Most of the systems are uninhabited. You can find some Empire Rebels outposts near the frontiers of the region, that is pretty dangerous. In the most parts of the region you will find an hazard that deal some ion and shield damage to your ships that are really serious, but if you have an Empire Countermeasure Module, you'll be okay. There is a little region of 3 system inside the Far Empire Space named "The Triangle", in this region of the space the far empire space hazard is particularly intense. Many ships entered these systems but didn't return back...
 
 ### The Rebels Deep
+The Rebels Deep is the very north part of the original Deep region. It is controlled by Empire Rebels and Pirates often go here. It is the home planets for the Empire Rebels. Many Merchants that go near this region never come back... Deep Security fleets are often sent in the frontier systems but it's rare to see them come back to the Republic successfully. It's a very dangerous place to be if you're not friend with the Empire Rebels.
 
 ### Lumbarian Space
 The Lumbarian Space covers a few systems in the Paradise Planets. It is governed by the Lumbarian Empire. No captains allied to the Cromha Empire are allowed to travel in it, and will be shot at sight.
