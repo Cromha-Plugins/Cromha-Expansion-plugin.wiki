@@ -182,6 +182,6 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 ***
 
-* 3016: The Lumbarian Empire buys Sol with a *massive* sum of money. The Republic is replaced by the Lumbarian Empire.
+* 3025: The Lumbarian Empire buys Sol with a *massive* sum of money. The Republic is replaced by the Lumbarian Empire.
 
-* 3016: Tension grows between the Lumbarian Empire and the Cromha Empire. War breaks out between them.
+* 3025: Tension grows between the Lumbarian Empire and the Cromha Empire. War breaks out between them.
