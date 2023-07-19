@@ -181,7 +181,6 @@ This timeline is provided mainly to assist with story writing, to make sure that
 * 3015: Some Empire colonnies in the Deep region rebels and the "Empire Rebels" faction is officially created. Tensions begin the Empire Rebels and The Empire Navy begins. It's where the player begin.
 
 ***
-*I hope it's OK that I'm adding precise dates after the player starts.*
 
 * 3016: The Lumbarian Empire buys Sol with a *massive* sum of money. The Republic is replaced by the Lumbarian Empire.
 
