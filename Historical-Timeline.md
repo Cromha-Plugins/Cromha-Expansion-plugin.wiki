@@ -170,7 +170,7 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2995: After many years of biding their time, the now-rich Lumbarian Exploits company purchases back the Lumbaria system and begins to expand again. They name themselves the Lumbarian Empire.
 
-* 2998: The Lumbarian started their ships industries by creating Republic modified warships. They was able to capture a Quarg Wardragon to replicate it. The Quarg are now in war with the Lumbarian Empire as well as the Great Alliance, since the Quarg are part of the Great Alliance.
+* 2998: The Lumbarian started their ships industries by creating Republic modified warships. They was able to capture a Quarg Wardragon to replicate it. The Quarg are now in war with the Lumbarian Empire as well as the Great Alliance, since the Quarg are part of the Great Alliance. However, there is little contact and the Lumbarian Empire tries to avert war.
 
 ***
 
