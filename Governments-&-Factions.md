@@ -62,9 +62,9 @@ This is a list of all the factions and governments currently in Endless Sky, org
 ### Tier 3
 
 * [Quarg](https://endless-sky.fandom.com/wiki/Quarg)
-* [Cromha Empire]
-  * [Empire Navy]
-  * [Mineria colonnies]
+* [Cromha Empire](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Cromha-Empire)
+  * Empire Navy
+  * Mineria colonnies
 
 ### Tier 4
 
