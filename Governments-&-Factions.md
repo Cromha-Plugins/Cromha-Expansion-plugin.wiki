@@ -52,7 +52,6 @@ This is a list of all the factions and governments currently in Endless Sky, org
   * [Kor Sestor](https://endless-sky.fandom.com/wiki/Kor_Sestor)
 
 * [Ka'het](https://endless-sky.fandom.com/wiki/Ka%27het)
-* [Empire Merchant]
 
 ### Tier 2.5
 
@@ -65,6 +64,7 @@ This is a list of all the factions and governments currently in Endless Sky, org
 * [Cromha Empire](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Cromha-Empire)
   * Empire Navy
   * Mineria colonnies
+  * Empire Merchant
 
 ### Tier 4
 
