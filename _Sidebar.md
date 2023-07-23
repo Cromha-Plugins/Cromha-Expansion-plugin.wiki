@@ -11,7 +11,7 @@
 
 ### Story & Lore
 * [Regions of the Galaxy](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Regions-of-the-galaxy)
-* [Governments & Major Factions](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Governments-&-Major-Factions)
+* [Governments & Major Factions](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Spacial-Organizations)
 * [Timeline of human space exploration & importants events](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Historical-Timeline)
 
 ### Community
