@@ -28,7 +28,7 @@ The Lumbarian Navy is, quite simply, the powerful fleet of ships that fight for 
 The Lumbarian Empire is the government of a group of systems by the Paradise Planets. They are on violent terms with the Cromha Empire because they purchased some Syndicate systems that were soon invaded. Also, the Lumbarian Empire will trade with the Empire Rebels.
 
 ## Organization
-## The Great Alliance
+### The Great Alliance
 
 The Great Alliance is an union with The Empire, the Wanderer, the Remnant, the Quarg and the Hai. It is a pact between this different alien species and The Empire to protect the communication and all commercial stuff in the north space of the galaxy but also in the Ember Waste, to assure deliveries of primal materials to the Remnant, who are isolated of the galaxy. But also to protect Quargs from the Hielarchics and the Coalition. But for The Empire, it is just a way to protect themselves from all Korath species like Kor Sestor, Kor Mereti and Kor Efreti, hostile Korath species that attack them often in the Empire Space.
 
