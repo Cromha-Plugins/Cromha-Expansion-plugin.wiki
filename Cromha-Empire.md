@@ -1,6 +1,13 @@
 *<p style="text-align: center;">"Your blast doors open, and you suddenly hear sounds of people talking, engines, bars and others... In the spaceport you can see huge and beautiful ships you've never seen before, some people seems to be human/cyborgs, and other aliens. You decide to enter the outfitter and you can find mysterious systems and devices that seems to be extremely advanced in technology. The only thing you know about these outfits is that you can't afford most of them."</p>*
 <p style="text-align: center;">-First contact with Empire planet</p>
 
+| Cromha Empire           | ![Cromha Empire](https://user-images.githubusercontent.com/87318892/250954060-0210316e-92d1-4d32-ae96-b95cf7466fea.png) |
+|-------------------------|-------------------------------------------------------------------------------------------------------|
+| Tier                    | 3                                                                                                     |
+| Capaital System         | Alldust, Alpha Cromha                                                                                 |
+| Home System             | Alldust, Alpha Cromha                                                                                 |
+| Hyperspace Capabilities | Plasma Drives(both Hyperdrive and Jump Drive), Wormholes                                              |
+
 The Cromha Empire is an Empire government that is headed by the Emperor Cromha. They home systems are in the Korath Space which is now called [Empire Space](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Regions-of-the-galaxy#the-empire-space). Also called 'The Empire', they are know for their powerful outfits and ships, who are extremely advanced and compact. It is one of the richest and the most powerful factions of the Milky Way. They also own different systems in [The Far Empire Space](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Regions-of-the-galaxy#the-far-empire-space), [The Core](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Regions-of-the-galaxy#the-core), [The Rim](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Regions-of-the-galaxy#the-rim), [The Ember Waste](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Regions-of-the-galaxy#the-ember-waste) and [The Graveyard](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Regions-of-the-galaxy#the-graveyard).
 
 ## History
