@@ -57,6 +57,7 @@ This is a list of all the factions and governments currently in Endless Sky, org
 ### Tier 2.5
 
 * [Heliarch](https://endless-sky.fandom.com/wiki/Heliarch)
+* [Lumbarian Empire]
 
 ### Tier 3
 
