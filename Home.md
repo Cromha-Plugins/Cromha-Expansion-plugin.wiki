@@ -14,6 +14,7 @@ Welcome to my plugin's wiki! Whether you're just looking for more information ab
 ### Story & Lore
 * [Regions of the Galaxy](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Regions-of-the-galaxy)
 * [Spacial Organizations](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Spacial-Organizations)
+* [Factions & Governments](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Governments-&-Factions)
 * [Timeline of human space exploration & importants events](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Historical-Timeline)
 
 ### Community
