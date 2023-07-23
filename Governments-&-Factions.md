@@ -28,3 +28,50 @@ This is a list of all the factions and governments currently in Endless Sky, org
 
 * [Merchant](https://endless-sky.fandom.com/wiki/)
 * [Independent](https://endless-sky.fandom.com/wiki/Independent)
+
+### Tier 1.5
+
+* [Coalition](https://endless-sky.fandom.com/wiki/Coalition)
+  * [Kimek](https://endless-sky.fandom.com/wiki/Kimek)
+  * [Saryds](https://endless-sky.fandom.com/wiki/Saryds)
+  * [Arachi](https://endless-sky.fandom.com/wiki/Arachi)
+* Hai
+  * [Hai](https://endless-sky.fandom.com/wiki/Hai)
+  * [Unfettered Hai](https://endless-sky.fandom.com/wiki/Unfettered_Hai)
+* Korath
+  * [Korath Exiles](https://endless-sky.fandom.com/wiki/Korath_Exiles)
+  * [Kor Efreti](https://endless-sky.fandom.com/wiki/Kor_Efreti)
+
+* [Remnant](https://endless-sky.fandom.com/wiki/Remnant)
+
+### Tier 2
+
+* [Wanderers](https://endless-sky.fandom.com/wiki/Wanderers)
+* Korath Automata
+  * [Kor Mereti](https://endless-sky.fandom.com/wiki/Kor_Mereti)
+  * [Kor Sestor](https://endless-sky.fandom.com/wiki/Kor_Sestor)
+
+* [Ka'het](https://endless-sky.fandom.com/wiki/Ka%27het)
+
+### Tier 2.5
+
+* [Heliarch](https://endless-sky.fandom.com/wiki/Heliarch)
+
+### Tier 3
+
+* [Quarg](https://endless-sky.fandom.com/wiki/Quarg)
+
+### Tier 4
+
+* [Drak](https://endless-sky.fandom.com/wiki/Drak)
+
+### Multi-Tier/Unknown
+
+These factions vary wildly between what tier they are, depending on the circumstances in which they are encountered by the player.
+
+* [Alphas](https://endless-sky.fandom.com/wiki/Alphas)
+* [Pug](https://endless-sky.fandom.com/wiki/Pug)
+* [Builders](https://endless-sky.fandom.com/wiki/Builders)
+
+* [Author](https://endless-sky.fandom.com/wiki/Person_Ships)
+* Indigenous Lifeform/Creature
