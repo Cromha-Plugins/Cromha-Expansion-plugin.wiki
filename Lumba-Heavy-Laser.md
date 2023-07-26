@@ -10,6 +10,7 @@ Attributes| Lumba Heavy Laser
 Image| ![lumba heavy laser](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/blob/main/images/outfit/mod%20heavy%20laser.png)
 Cost| 60,000
 Mass| 23
+Range| 400
 Shield Damage/Second| 210
 Hull Damage/Second| 210
 Burn Damage/Second| 7,800
