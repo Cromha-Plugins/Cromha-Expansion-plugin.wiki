@@ -7,7 +7,7 @@ Technically, Empire nanobots don't need any batteries because of their small amo
 It can be found in all lifdot outfitters. The Multiphasic Capacitor is in the Base outfitter of the Lifdot Industries.
 
 ### Data
-Attributes| Empire Hai Chasm Batteries
+Attributes| Multiphasic Capacitor
 ------|------
 Image| ![empire capacitor](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/assets/87318892/15046744-3faf-40d4-9a93-f05dbdb80acd)
 Cost| 7,900
