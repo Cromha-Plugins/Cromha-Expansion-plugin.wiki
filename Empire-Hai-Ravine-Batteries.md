@@ -5,7 +5,7 @@ Cromha Empire used as model The Hai Ravine Battery to implemente some technology
 This is the fourth-level of Empire Hai Batteries.
 
 ### Outfitter
-It can be found in any place at the Empire Space.
+It can be found in some Lifdot outfitter. The Empire Hai Ravine Batteries are in advanced Lifdot power outfitters.
 
 ### Data
 Attributes| Empire Hai Ravine Batteries
@@ -14,5 +14,5 @@ Image| ![large battery empire](https://user-images.githubusercontent.com/8731889
 Cost| 49,000
 Mass| 45
 Outfit Space| 45
-Energy Storage| 34350
+Energy Storage| 34,350
 Storage Efficiency (Capacity / Mass)| 763.3
