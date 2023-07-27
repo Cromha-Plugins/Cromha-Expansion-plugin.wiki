@@ -1,7 +1,7 @@
 ### Description
 After The Empire and Hais made an alliance between their two governments, Hais shared their Tech to Cromha Empire.
 
-Cromha Empire used as model The Hai Ravine Battery to implemente some technology to improve capacity and lower the mass of the battery to equip it to their ships. This is the most advanced battery in all human space.
+Cromha Empire used as model The Hai Ravine Battery to implement some technology to improve capacity and lower the mass of the battery to equip it to their ships. This is the most advanced battery in all human space.
 This is the fourth-level of Empire Hai Batteries.
 
 ### Outfitter
