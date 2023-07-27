@@ -5,7 +5,7 @@ Cromha Empire used as model The Hai Chasm Battery to implemente some technology 
 This is the smallest Empire Hai batteries.
 
 ### Outfitter
-It can be found in any place at the Empire Space.
+It can be found in almost any Lifdot outfitter. The Empire Hai Chasm Batteries are in basic and advanced Lifdot power outfitters.
 
 ### Data
 Attributes| Empire Hai Chasm Batteries
@@ -14,5 +14,5 @@ Image| ![tiny battery empire](https://user-images.githubusercontent.com/87318892
 Cost| 8,000
 Mass| 5
 Outfit Space| 5
-Energy Storage| 4164
+Energy Storage| 4,164
 Storage Efficiency (Capacity / Mass)| 832.8
