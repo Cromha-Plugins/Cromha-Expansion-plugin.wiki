@@ -5,7 +5,7 @@ Cromha Empire used as model The Hai Fissure Battery to implemente some technolog
 This is the second-level of Empire Hai Batteries.
 
 ### Outfitter
-It can be found in any place at the Empire Space.
+It can be found in almost any Lifdot outfitter. The Empire Hai Fissuer Batteries are in basic and advanced Lifdot power outfitters.
 
 ### Data
 Attributes| Empire Hai Fissure Batteries
@@ -14,5 +14,5 @@ Image| ![small battery empire](https://user-images.githubusercontent.com/8731889
 Cost| 12,000
 Mass| 10
 Outfit Space| 10
-Energy Storage| 7836
+Energy Storage| 7,836
 Storage Efficiency (Capacity / Mass)| 783.6
