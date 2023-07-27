@@ -1,3 +1,5 @@
+_See [Lifdot Industries Outfitter](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Lifdot-Industries-Outfitter) for outfitter sales._
+
 ## Guns
 
 ## Turrets
