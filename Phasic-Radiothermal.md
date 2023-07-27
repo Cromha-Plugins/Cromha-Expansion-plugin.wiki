@@ -19,4 +19,4 @@ Energy Generation| 498
 Cooling| 702
 Heat Generation| 1,080
 Energy Efficiency (Energy Generation / Mass)| 33.2
-Cooling Effiency (Cooling / Mass)| 46.8
+Cooling Efficiency (Cooling / Mass)| 46.8
