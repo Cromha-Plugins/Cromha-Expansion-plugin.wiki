@@ -3,7 +3,7 @@ Welcome to my plugin's wiki! Whether you're just looking for more information ab
 ## Wiki navigation
 ### Gameplay
 * [Community Glossary](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Community-Glossary)
-* Empire mission & Empire Storyline
+* Storylines
 * [Cromha Outfits Avaibles](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Outfits-avaibles)
 * [Lumbarian Outfits Available](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Lumbarian-Outfits)
 * [Cromha Ships Avaibles](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Ships-avaibles)
