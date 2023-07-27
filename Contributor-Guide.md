@@ -81,23 +81,29 @@ Here are some tips to code addons or create your own plugin:
   |         ...
   |
   |-- ships/
-  |   |-- <ship code name>/
-  |     3D/ (the 3D models)
-  |       <ship code name>.blend
-  |     GIMP/ (optional, only if you added metal texture to your render)
-  |       <ship code name>.xcf
-  |       <ship code name>-thumb.xcf
-  |     rendering/ (the blender renders in PNG format)
-  |       raw/ (the render of your blender model without any re-scaling and GIMP modifications)
-  |         <ship code name>.png
-  |         <ship code name>-thumb.png
-  |       final/ (the render of your blender model with GIMP modifications)
-  |         <ship code name>.png
-  |         <ship code name>-thumb.png
-  |       sprites/ (the render of your blender model with GIMP modifications and re-scaling for the game)
-  |         <ship code name>.png
-  |         <ship code name>-thumb.png
-  |     templates/ (optional, only if you use other parts of blender models that are not already in the source/ directory)
+      |-- <ship code name>/
+          |-- 3D/ (the 3D models)
+          |   |-- <ship code name>.blend
+          |       ...
+          |-- GIMP/ (optional, only if you added metal texture to your render)
+          |   |-- <ship code name>.xcf
+          |   |-- <ship code name>-thumb.xcf
+          |       ...
+          |-- rendering/ (the blender renders in PNG format)
+          |   |-- raw/ (the render of your blender model without any re-scaling and GIMP modifications)
+          |   |   |-- <ship code name>.png
+          |   |   |-- <ship code name>-thumb.png
+          |   |       ...
+          |   |-- final/ (the render of your blender model with GIMP modifications)
+          |   |   |-- <ship code name>.png
+          |   |   |-- <ship code name>-thumb.png
+          |   |       ...
+          |   |-- sprites/ (the render of your blender model with GIMP modifications and re-scaling for the game)
+          |   |   |-- <ship code name>.png
+          |   |   |-- <ship code name>-thumb.png
+          |   |       ...
+          |-- templates/ (optional, only if you use other parts of blender models that are not already in the source/ directory)
+              ...
 ```
 
 _Where <ship code name> is your ship model name without any caps and <outfit code name> is your outfit model name without any caps._
