@@ -4,12 +4,12 @@ _"Do not let their Navy ships deceive you. They are powerful, with the ability t
 
 -Unwritten faction log entry for the Lumbarian Empire.
 
-| Lumbarian Empire           | ![Lumbarian Empire](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/raw/main/images/outfit/license/lumbarian.png) |
-|-------------------------|-------------------------------------------------------------------------------------------------------|
+| Lumbarian Empire           | ![lumbarian Ecthelion-Class](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/assets/87318892/f195a9b3-422c-4d44-9667-6d3387d41f19) |
+|:-------------------------:|:-------------------------------------------------------------------------------------------------------:|
 | Tier                    | 2.5                                                                                                     |
-| Capaital System         | Lumbarian High Command, Lumbaria                                                                                 |
-| Home System             | Lumbarian High Command, Lumbaria                                                                                 |
-| Hyperspace Capabilities | Hyperdrives and Jump Drives                                              |
+| Capaital System         | Lumbarian Middle Earth, Lumbaria                                                                                 |
+| Home System             | Lumbarian Middle Earth, Lumbaria                                                                                 |
+| Hyperspace Capabilities | Hyperdrives and Sun Drives                                              |
 
 The Lumbarian Empire is a powerful faction led by Emperor Lumbar VII. While they only control a relatively small amount of space, the Emperor plans on one day replacing the Republic.
 
