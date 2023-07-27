@@ -2,7 +2,7 @@
 ### Gameplay
 * [Community Glossary](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Community-Glossary)
 * Empire mission & Empire Storyline
-* [Cromha Outfits Avaibles](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Outfits-avaibles)
+* [Cromha Outfits Avaibles](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-outfits)
 * [Lumbarian Outfits Available](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Lumbarian-Outfits)
 * [Cromha Ships Avaibles](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Ships-avaibles)
 * [Lumbarian Ships Available]~(https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Lumbarian-Ships)~
