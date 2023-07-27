@@ -6,7 +6,6 @@
 * [Lumbarian Outfits Available](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Lumbarian-Outfits)
 * [Cromha Ships Avaibles](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Ships-avaibles)
 * [Lumbarian Ships Available]~(https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Lumbarian-Ships)~
-* [Planet and Systems](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Planets-and-Systems)
 * Outfitters
 * Shipyards
 * Other Addons
