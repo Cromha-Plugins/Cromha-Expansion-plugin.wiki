@@ -5,8 +5,7 @@ Cromha Empire used as model The Hai Gorge Battery to implemente some technology 
 This is the third-level of Empire Hai Batteries.
 
 ### Outfitter
-It can be found in any place at the Empire Space.
-
+It can be found in almost any Lifdot outfitter. The Empire Hai Gorge Batteries are in basic and advanced Lifdot power outfitters.
 ### Data
 Attributes| Empire Hai Gorge Batteries
 ------|------
@@ -14,5 +13,5 @@ Image| ![medium battery empire](https://user-images.githubusercontent.com/873188
 Cost| 28,000
 Mass| 27
 Outfit Space| 27
-Energy Storage| 17044
+Energy Storage| 17,044
 Storage Efficiency (Capacity / Mass)| 631.2
