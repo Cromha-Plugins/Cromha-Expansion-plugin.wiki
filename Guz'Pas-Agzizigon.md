@@ -37,7 +37,7 @@ They mostly use gunboat-size ships.
 
 They're probably tier 2 because their ships are weak health-wize, more like a little stronger than human, but their weaponry is very powerful. They also swarm and have large fleets.
 
-They also have interesting shields. Their shields have a several-second recharge delay, but that does not make as much of a difference. They actually have fairly strong shields compared to their light hull, but they always let 25% of the damage through. They do not need as much energy, though. Now, their shields use is in its resistance to effects: ion, heat, disruption, etc.
+They also have interesting shields. Their shields have a several-second recharge delay, but that does not make as much of a difference. They actually have fairly strong shields compared to their light hull, but they always let a percentage of the damage through. They do not need as much energy, though. Now, their shields use is in its resistance to effects: ion, heat, slowing, etc.
 
 ### Ships:
 ### Outfits:
