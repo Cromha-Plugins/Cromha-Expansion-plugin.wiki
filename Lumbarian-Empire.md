@@ -1,4 +1,4 @@
-_"The Lumbarian Empire is one of the most powerful human factions, with its powerful designs and the ability to stick hundreds of tons of space into already powerful ships. Imperial Fire Industries is one of the most well-funded manufacturing corporation, second only to Lifdot, their greatest enemy._
+_"The Lumbarian Empire is one of the most powerful human factions, with its powerful designs and the ability to stick hundreds of tons of space into already powerful ships. Imperial Fire Industries is one of the most well-funded manufacturing corporation, second only to the Lifdot Industries, their greatest enemy._
 
 _"Do not let their Navy ships deceive you. They are powerful, with the ability to destroy your silly little pirate fleet."_
 
