@@ -5,7 +5,7 @@ _"<unwritten>"_
 | Guz'Pas Agzizigon           | ![guz'pas chisel]() |
 |:-------------------------:|:-------------------------------------------------------------------------------------------------------:|
 | Tier                    | 2                                                                                                     |
-| Capaital System         | Guz'Zank, Guz'Dul                                                                                 |
+| Capital System         | Guz'Zank, Guz'Dul                                                                                 |
 | Home System             | Guz'Ul, Guz'Makk                                                                                 |
 | Hyperspace Capabilities | Hyperdrives                                              |
 
