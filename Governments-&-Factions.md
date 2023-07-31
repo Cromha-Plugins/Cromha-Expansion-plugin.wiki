@@ -43,6 +43,7 @@ This is a list of all the factions and governments currently in Endless Sky, org
   * [Kor Efreti](https://endless-sky.fandom.com/wiki/Kor_Efreti)
 
 * [Remnant](https://endless-sky.fandom.com/wiki/Remnant)
+  * [Far Remnants](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Spacial-Organizations#groups-of-people)
 
 ### Tier 2
 
