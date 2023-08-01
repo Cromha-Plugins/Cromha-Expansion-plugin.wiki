@@ -4,7 +4,7 @@ The Lifdot Industries, named after the Lifdot system where this corporation bega
 
 The Lifdot Industries produce and sell all of their ships and the outfits to all Cromha Empire and Mineria colonies planets as well as stations. The Lifdot Industries at first produce all their outfits & ships but also produce all Empire Navy technologies (ships and outfits) in all military basements of the Empire Navy. The Lifdot Industries mainly use quatalant as primary materials for theirs outfits and their ships but also antimatter for more advanced technologies. It's because of the Lifdot Industries that the Cromha Empire is classed tier 5. The Lifdot Industries is probably worth 9,000 Quadrillions nowadays.
 
-## Outfitters
+## Outfitters & Shipyards
 <details>
 
   <summary>Expand</summary>
