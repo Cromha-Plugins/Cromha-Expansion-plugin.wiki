@@ -17,11 +17,15 @@ The Mineria colonnies are in some way part of The Empire Navy. They are principa
 
 
 The Lifdot Industries, named after the Lifdot system where this corporation began on the Crodust planet, which is now the primary military basement of the Empire Navy are the different industries that produces all the primal materials in the Empire and Far Empire Space. It is also an military science enterprise, they study many different things in the galaxy, to improve the empire outfits and ships. They are the manufacturer of the Mineria colonnies. Of course the industry is based on the Lifdot system but also in the Prima Lifdot system, in the Korath Space. Recently, they started researches in the Ember Watse.
-## Lumbarian Empire factions
+## Lumbarian Corporations
 
 ### Lumbarian Navy
 
 The Lumbarian Navy is, quite simply, the powerful fleet of ships that fight for the Lumbarian Empire. They mainly use super-upgraded Navy ships.
+
+### Imperial Fire Industries
+
+The Imperial Fire Industries is the industries that produce, create and export all Lumbarian Empire outfitters and shipyards sales to all Lumbarian Empire planets.
 
 ### Lumbarian Empire
 
