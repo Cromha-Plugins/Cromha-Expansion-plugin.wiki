@@ -28,7 +28,7 @@ The Lumbarian Navy is, quite simply, the powerful fleet of ships that fight for 
 
 The Imperial Fire Industries is the industries that produce, create and export all Lumbarian Empire outfitters and shipyards sales to all Lumbarian Empire planets.
 
-### Lumbarian Empire
+### [Lumbarian Empire](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Lumbarian-Empire)
 
 The Lumbarian Empire is the government of a group of systems by the Paradise Planets. They are on violent terms with the Cromha Empire because they purchased some Syndicate systems that were soon invaded. Also, the Lumbarian Empire will trade with the Empire Rebels.
 
