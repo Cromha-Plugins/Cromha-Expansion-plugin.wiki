@@ -5,7 +5,7 @@
 | Cromha Empire           | ![Cromha Empire](https://user-images.githubusercontent.com/87318892/250954060-0210316e-92d1-4d32-ae96-b95cf7466fea.png) |
 |:-----------------------:|:-----------------------------------------------------------------------------------------------------:|
 | Tier                    | 5                                                                                                     |
-| Capital System          | Alldust, Alpha Cromha                                                                                 |
+| Capital System          | Cordust, Lifdot                                                                                       |
 | Home System             | Alldust, Alpha Cromha                                                                                 |
 | Hyperspace Capabilities | Plasma Drives(both Hyperdrive and Jump Drive capabilities) + Jump Tunnels                                          |
 
