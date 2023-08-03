@@ -24,6 +24,7 @@ Escort         | Can refer to either ships that are part of the player's fleet, 
 Farming        | Taking some repeated action over a length of time in order to achieve a goal (e.g. obtaining a large number of some outfit, credits, or reputation). |
 \<first> \<last> | The player character.|
 FW             | Free Worlds. |
+AM             | Anti-Missile. |
 Kiting         | Maneuvering such that you can attack your enemy while they cannot attack you. |
 Minmax         | Minimizing undesired stats or attributes while maximizing desired stats or attributes. |
 Piracy Threat  | How attractive your fleet is to raids by pirates, increased by how much cargo space you have and decreased by the total DPS of your fleet. |
