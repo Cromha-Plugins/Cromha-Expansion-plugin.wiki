@@ -27,7 +27,7 @@ The [Lifdot Industries](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/
 ## Technology
 The Cromha Empire technology is extremely advanced to the point some of it is nearly incomprehensible to human minds. While their weapons and engines are powerful, they require non that massive amounts of energy to function. Their recent antimatter technologies are also probably the most advanced devices of the galaxy. It's why you'll need special Licenses that you can gain if the Cromha Empire trust in you to buy any Lifdot systems. And for more advanced systems you'll need an Empire Navy licenses and for prototype/deadly systems you'll need to be part of the high Cromha Empire.
 
-The Cromha Empire has create a ship called the "Black Manta" that you can find 3 of them in the Saykain system near Saggitarus A°. They are at this system to refrain any Empire enemies and the 3 Black Mantas are named after the 3 Archons that are located in the very north of the Korath/Empire Space. The player don't know anything about and it seems as powerful as an Drak Archon but even more mysterious.
+The Cromha Empire has create a ship called the "Black Manta" that you can find 3 of them in the Saykain system near Saggitarus A*. They are at this system to refrain any Empire enemies and the 3 Black Mantas are named after the 3 Archons that are located in the very north of the Korath/Empire Space. The player don't know anything about and it seems as powerful as an Drak Archon but even more mysterious.
 
 ### Ships:
 
