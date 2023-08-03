@@ -70,14 +70,12 @@ This is a list of all the factions and governments currently in Endless Sky, org
 
 ### Tier 4
 
-* [Drak](https://endless-sky.fandom.com/wiki/Drak)
-
-### Tier 5
-
 * [Cromha Empire](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Cromha-Empire)
   * Empire Navy
   * Mineria colonnies
   * Empire Merchant
+
+* [Drak](https://endless-sky.fandom.com/wiki/Drak)
 
 
 ### Multi-Tier/Unknown
