@@ -1,6 +1,6 @@
 *"Your blast doors open, and you suddenly hear sounds of people talking, engines, bars and others... In the spaceport you can see huge and beautiful ships you've never seen before, some people seems to be human/cyborgs, and other aliens. You decide to enter the outfitter and you can find mysterious systems and devices that seems to be extremely advanced in technology. The only thing you know about these outfits is that you can't afford most of them."*
 
--First contact an with Empire planet
+-First contact with an Empire planet
 
 | Cromha Empire           | ![Cromha Empire](https://user-images.githubusercontent.com/87318892/250954060-0210316e-92d1-4d32-ae96-b95cf7466fea.png) |
 |:-----------------------:|:-----------------------------------------------------------------------------------------------------:|
