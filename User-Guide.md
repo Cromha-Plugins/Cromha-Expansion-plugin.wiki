@@ -5,6 +5,8 @@
 How do I download a mod?
 Downloading mods is simple. There are two ways of doing this, and only one must be done to successfully download a mod.
 
+If you're on a version of Endless Sky higher or equal to 1.10.2, you can access your plugin directory by going into the game settings and open the plugin tab then click of the `plugin folder`button. If not, here is the following steps:
+
 The first (and recommended way) requires you to find an already existing plugins folder that is in a different location than the rest of the Endless Sky files. That folder can be found here (**if you don't have any of these folders, check [this](https://github.com/endless-sky/endless-sky/wiki/CreatingPlugins)**):
 
     Linux: ~/.local/share/endless-sky/
