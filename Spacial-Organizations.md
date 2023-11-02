@@ -3,20 +3,20 @@
 ## Cromha Incorporation
 ### Empire Navy
 
-The Empire Navy, usually called The Empire or Cromha Empire is an military organization that rules all system that The Cromha Empire controls. They defend the empires systems in the core from the Syndicates and Pirates, but also from Empire Rebels, who often intercept Mineria colonnies transports. They are one of the most advanced military organization with their great ships and high tech outfits, that lets them dominate other major organizations in term of combat power. They created an Alliance in the year of 2973 with Hais, Wanderers, Quargs and Remnants.
+The Empire Navy, usually called The Empire or Cromha Empire is an military organization that rules all system that The Cromha Empire controls. They defend the empires systems in the core from the Syndicates and Pirates, but also from Empire Rebels, who often intercept Mineria Colonies transports. They are one of the most advanced military organization with their great ships and high tech outfits, that lets them dominate other major organizations in term of combat power. They created an Alliance in the year of 2973 with Hais, Wanderers, Quargs and Remnants.
 
 ### Empire Merchants
 
-The Empire Merchant is kind of an global organization like the Mineria colonnies, an organization that gives rights for trading, space traveling to people who are part of it. The difference with the Mineria colonnies is that, they are not a government and they don't own any system, planet or station. Everyone that comes from everywhere can be part of this organization and start they journey in the Empire Space not as an Empire worker, employee or anything like that but as a free Merchant.
+The Empire Merchant is kind of an global organization like the Mineria Colonies, an organization that gives rights for trading, space traveling to people who are part of it. The difference with the Mineria Colonies is that, they are not a government and they don't own any system, planet or station. Everyone that comes from everywhere can be part of this organization and start they journey in the Empire Space not as an Empire worker, employee or anything like that but as a free Merchant.
 
-### The Mineria colonnies
+### The Mineria Colonies
 
-The Mineria colonnies are in some way part of The Empire Navy. They are principally a products exportation company. They sell Mineria materials in the whole Empire Space for cheap prizes and also sell them to some allies to the Empire Navy. The Mineria colonnies are one of the richest organizations in the whole galaxy, they produced more than 4894B credits in the year of 3018. Contrarily to the Merchants, their ships have great defenses and great cargo capacity. You can find them everywhere in the Empire Space.
+The Mineria Colonies are in some way part of The Empire Navy. They are principally a products exportation company. They sell Mineria materials in the whole Empire Space for cheap prizes and also sell them to some allies to the Empire Navy. The Mineria Colonies are one of the richest organizations in the whole galaxy, they produced more than 4894B credits in the year of 3018. Contrarily to the Merchants, their ships have great defenses and great cargo capacity. You can find them everywhere in the Empire Space.
 
 ### Lifdot Industries
 
 
-The Lifdot Industries, named after the Lifdot system where this corporation began on the Crodust planet, which is now the primary military basement of the Empire Navy are the different industries that produces all the primal materials in the Empire and Far Empire Space. It is also an military science enterprise, they study many different things in the galaxy, to improve the empire outfits and ships. They are the manufacturer of the Mineria colonnies. Of course the industry is based on the Lifdot system but also in the Prima Lifdot system, in the Korath Space. Recently, they started researches in the Ember Watse. Check the [Lifdot Indsutires sales](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Lifdot-Industries-Outfitter).
+The Lifdot Industries, named after the Lifdot system where this corporation began on the Crodust planet, which is now the primary military basement of the Empire Navy are the different industries that produces all the primal materials in the Empire and Far Empire Space. It is also an military science enterprise, they study many different things in the galaxy, to improve the empire outfits and ships. They are the manufacturer of the Mineria Colonies. Of course the industry is based on the Lifdot system but also in the Prima Lifdot system, in the Korath Space. Recently, they started researches in the Ember Watse. Check the [Lifdot Indsutires sales](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Lifdot-Industries-Outfitter).
 
 ## Lumbarian Corporations
 
@@ -39,7 +39,7 @@ The Great Alliance is an union with The Empire, the Wanderer, the Remnant, the Q
 
 ### Empire Rebels
 
-The Empire Rebels are some type of Pirates that usually intercept Mineria colonnies convoit or even small Empire Navy fleets. They have highly advanced technologies and ships. They have advanced stations everywhere in the galaxy. They seems inoffensive like Pirates but they actually has a huge fleet and partizans that are everywhere in the galaxy from Free Worlds, Syndicate, Repulic and even in the Coalition. They  are some sort of Alliance or Coalition that fight to defeat The Empire.
+The Empire Rebels are some type of Pirates that usually intercept Mineria Colonies convoit or even small Empire Navy fleets. They have highly advanced technologies and ships. They have advanced stations everywhere in the galaxy. They seems inoffensive like Pirates but they actually has a huge fleet and partizans that are everywhere in the galaxy from Free Worlds, Syndicate, Repulic and even in the Coalition. They  are some sort of Alliance or Coalition that fight to defeat The Empire.
 
 ## Groups Of People
 ### Far Remnants

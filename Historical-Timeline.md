@@ -146,7 +146,7 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2880: Lovelace Labs is established as a producer of defense systems for starships.
 
-* 2885: Discover of the advanced korath space, now named "The Empire Space" by the explorer Cromha; and installation of secrets colonnies in some system like Alpha Cromha or Astroid.
+* 2885: Discover of the advanced korath space, now named "The Empire Space" by the explorer Cromha; and installation of secrets colonies in some system like Alpha Cromha or Astroid.
 
 * 2890: As a result of the increased planetary exploration, a hidden colony of Alphas who survived the Alpha War is discovered in the Dirt Belt. Because the Alphas have unstable genetics and most of their offspring have fatal gene combinations, they have not succeeded in growing larger than a group of about 50 people. While the Republic is trying to decide how to deal with them, they disappear from their colony, possibly into alien space.
 
@@ -162,7 +162,7 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 2970: Creation of the Empire Ringwolrd and the great alliance, but The Empire is still not officialy an government, only a Syndicate colonny for now.
 
-* 2980: End of the independance war of the Syndicate colonnies to become "The Empire"
+* 2980: End of the independance war of the Syndicate colonies to become "The Empire"
 
 * 2980: Many Dirt Belt worlds are growing in population, but many of those worlds are barely habitable and too poor to afford terraforming. The gap between rich and poor worlds is growing.
 
@@ -180,7 +180,7 @@ This timeline is provided mainly to assist with story writing, to make sure that
 
 * 3010: A group of Remnant called the "Far Remnant" started growing up and developing in the Empire Space. They got a few systems with the help of The Empire. It is pretty secret, only a few people on the Empire Authorities are aware about this.
 
-* 3015: Some Empire colonnies in the Deep region rebels and the "Empire Rebels" faction is officially created. Tensions begin the Empire Rebels and The Empire Navy begins. It's where the player begin.
+* 3015: Some Empire colonies in the Deep region rebels and the "Empire Rebels" faction is officially created. Tensions begin the Empire Rebels and The Empire Navy begins. It's where the player begin.
 
 ***
 
