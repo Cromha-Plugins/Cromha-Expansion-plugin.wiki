@@ -7,7 +7,7 @@ _"Do not let their Navy ships deceive you. They are powerful, with the ability t
 | Lumbarian Empire           | ![lumbarian Ecthelion-Class](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/assets/87318892/f195a9b3-422c-4d44-9667-6d3387d41f19) |
 |:-------------------------:|:-------------------------------------------------------------------------------------------------------:|
 | Tier                    | 2.5                                                                                                     |
-| Capaital System         | Lumbarian Middle Earth, Lumbaria                                                                                 |
+| Capital System         | Lumbarian Middle Earth, Lumbaria                                                                                 |
 | Home System             | Lumbarian Middle Earth, Lumbaria                                                                                 |
 | Hyperspace Capabilities | Hyperdrives and Sun Drives                                              |
 
