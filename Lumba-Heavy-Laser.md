@@ -1,5 +1,5 @@
 ### Description
-The Lumba Heavy Laser is a highly advanced beam gun that can easily overheat any ship of a reasonable size. It has been designed by the Lumbarian Empire and is now one of their most used weapons upon Merchants.
+The Lumba Heavy Laser is a highly advanced beam gun that can easily overheat any ship of a reasonable size.
 
 ### Outfitters
 The Lumba Heavy Laser is available in most of the original Lumbarian Space.
