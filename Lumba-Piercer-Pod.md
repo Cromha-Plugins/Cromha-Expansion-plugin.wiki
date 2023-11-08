@@ -1,5 +1,5 @@
 ### Description
-Korath Piercer Missiles carry a pair of warheads. The first, a smaller one in the very tip of the missile, explodes on impact to blast a hole in the ship's shields to allow some of the subsequent, larger explosion to pierce through.
+Lumba Piercer Missiles carry a pair of warheads. The first, a smaller one in the very tip of the missile, explodes on impact to blast a hole in the ship's shields to allow some of the subsequent, larger explosion to pierce through.
 
 ### Outfitters
 The Lumba Piercer Pod is available in most of the original Lumbarian Space.
