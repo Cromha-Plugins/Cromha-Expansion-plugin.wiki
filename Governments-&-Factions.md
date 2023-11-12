@@ -54,10 +54,10 @@ This is a list of all the factions and governments currently in Endless Sky, org
 
 * [Ka'het](https://endless-sky.fandom.com/wiki/Ka%27het)
 
-* Guz'
-  * [Guz'Pas](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Guz'Pas-Agzizigon)
-  * [Guz'Huk](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Guz'Huk-Agzizigon)
-  * [Guz'Kah](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Guz'Kah-Agzizigon)
+* [Guz'](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/wiki/Guz')
+  * Guz'Pas
+  * Guz'Huk
+  * Guz'Kah
 
 ### Tier 2.5
 
