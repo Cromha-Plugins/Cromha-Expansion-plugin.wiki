@@ -1,10 +1,35 @@
 _See [Lifdot Industries Outfitter](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Lifdot-Industries-Outfitter) for outfitter sales._
 
 ## Guns
+Image| Name| Cost
+------|------|------
+![empire particle cannon](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/00ae3760-b868-445c-92b5-0fae2fa4a452)| [Empire Particle Gun](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-Particle-Gun)| 220,000
+![empire particle twin](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/6521e312-bd0b-42ac-9ce9-dfe0dff21848)| [Twin Empire Particle](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Twin-Empire-Particle)| 530,000
+![ion proton gun](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/7c257e61-4100-495c-ab1c-d90e82d48763)| [Ion Proton Gun](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Ion-Proton-Gun)| 300,000
+![nucleavoltaic repeater](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/45ad1d84-2c6a-4c12-aaa3-68f4f929fc8e)| [Nuclavoltaic Repeater](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Nuclavoltaic-Repeater)| 306,000
+![scrambling beam](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/e7221fae-727f-4899-839d-9f178c5b471c)| [Scrambling Beam](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Scrambling-Beam)| 45,000
+![alldust beam canon](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/4827d370-e0d4-483a-b705-9da640ef16f9)| [Alldust Beam Canon](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Alldust-Beam-Canon)| 760,000
+![wel'y beam](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/9e0d3ee7-f845-4b3b-828b-4f6a8662cca8)| [Wel'y Beam Canon](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Wel'y-Beam-Canon)| 1,580,000
+![empire heaver](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/bf13e60c-2200-4800-a53a-1230556ca030)| [Langrage Empire-Heaver](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Langrage-Empire-Heaver)| 3,450,000
+
 
 ## Turrets
+Image| Name| Cost
+------|------|------
+![empire particle turret](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/fbaac8ac-01be-493e-9f79-5ed9c3e2fd3f)| [Empire Particle Turret](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Empire-Particle-Turret)| 250,000
+![ion proton turret](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/d95313ff-7968-4409-9e8f-66c324401be9)| [Ion Proton Turret](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Ion-Proton-Turret)| 260,000
+![nucleavoltaic repeater turret](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/7113d00b-1414-40c5-9506-ef6a3c1ac795)| [Nuclavoltaic Turret](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Nuclavoltaic-Turret)| 306,000
+![grab-strike empire](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/c3545b4f-51e7-43e0-ac66-49613ca68caa)| [Grab-Strike Blaze](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Grab-Strike-Blaze)| 901,000
+![alldust beam turret](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/53e9197c-cc05-40dc-9872-f1785ea46300)| [Alldust Beam Turret](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Alldust-Beam-Turret)| 1,730,000
+![wel'y beam turret](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/d7a09bde-4adf-471c-a657-afd28634960f)| [Wel'y Beam Turret](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Wel'y-Beam-Turret)| 1,890,000
+![dual wel'y beam turret](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/c63a1be4-25de-454d-9c72-298b5bf623cb)| [Dual Wel'y Beam Turret](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Dual-Wel'y-Beam-Turret)| 2,300,000
+![draining field device](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/4446a96f-5d5d-4bf3-a62e-18645c245c19)| [Draining Field Device](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Deraining-Field-Device)| 7,800,000
 
 ## Anti-Missile
+Image| Name| Cost
+------|------|------
+![multiphasic_anti_missile](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/76210fc8-05e1-479b-9d4c-a3342e9a3b49)| [Multiphasic Anti-Missile](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Multiphasic-Anti-Missile)| 55,000
+![anti-missile field](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/assets/87318892/bdaa4702-1912-44fd-943e-2b72da8b2bdb)| [Anti-Missile Field Device](https://github.com/OcelotWalrus/Cromha-Expansion-plugin/wiki/Anti-Missile-Field-Device)| 7,800,000
 
 ## Secondary Weapons
 
