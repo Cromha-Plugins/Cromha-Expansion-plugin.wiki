@@ -2,6 +2,8 @@
 
 *You can download other plugins [here](https://endless-sky.github.io/plugins.html)*
 
+### Mac/Windows/Linux Download
+
 How do I download a mod?
 Downloading mods is simple. There are two ways of doing this, and only one must be done to successfully download a mod.
 
@@ -50,3 +52,37 @@ plugins/
 No other form of installation is needed. At this point, simply run Endless Sky and play, and the changes that the mod brings will be applied to your game automatically. 
 
 Note that in the plugin settings in-game, you can enable or disable installed plugins so you don't have to delete the folders if you don't want to play with a plugin.
+
+### Android Download
+
+If you are playing Endless Sky on the [mobile](https://github.com/thewierdnut/endless-mobile) version for Android, you can follow one of two steps to download the plugin. You can either use `git clone` in [Termux](https://termux.dev/en/) (or another terminal emulator for Android) or download the plugin from the [releases](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/releases) page.
+
+
+
+Using a terminal emulator such as [Termux](https://termux.dev/en/):
+- `git clone https://github.com/OcelotWalrus/Cromha-Expansion-plugin.git` in the terminal emulator.
+- Open Endless Sky.
+- Navigate to Preferences > Plugins.
+- Press "Import."
+- Navigate to the compressed file (usually located in your downloads folder).
+- Open the file.
+- Follow the prompts.
+- Enjoy the plugin! (Or any other plugins!)
+
+
+
+Using the [releases](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/releases) page:
+- Navigate to the [releases](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/releases) page.
+- Choose a continuous version (may be unstable) or a stable version (which has a version number and is marked with "Stable").
+- Download either of the .zip or .tar.gz files (You will get the same result.).
+- Open Endless Sky.
+- Navigate to Preferences > Plugins.
+- Press "Import."
+- Navigate to the compressed file (usually located in your downloads folder).
+- Open the file.
+- Follow the prompts.
+- Enjoy the plugin! (Or any other plugins!)
+
+Updating the plugin is as simple as navigating to the cloned directory in your terminal emulator and using `git pull` or downloading a newer release on the [releases](https://github.com/Cromha-Plugins/Cromha-Expansion-plugin/releases) page, and then you should follow the above steps.
+
+Note: If the game crashes on startup, this could indicate your device is not powerful enough to run with the plugin installed. If you have any other plugins enabled, you could try disabling or removing (preferably disabling) them (**This can break your saves!**).
